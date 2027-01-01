@@ -200,6 +200,11 @@ def run_final(
         if verbose:
             print(f"  final-{idx} scores: {scores} | in target: {sum(in_target.values())}/3", flush=True)
 
+    # Keep the submission folder self-contained: the improvement log comes from the demo run.
+    demo_log = pb_path.parent.parent / "improvement_log.md"
+    if demo_log.exists():
+        shutil.copyfile(demo_log, out / "improvement_log.md")
+
     summary = {
         "created_at": datetime.now(timezone.utc).isoformat(),
         "dates": dates,
