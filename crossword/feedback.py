@@ -17,6 +17,7 @@ Two cooperating parts, both driven only by the play logs:
 """
 from __future__ import annotations
 
+import re
 from copy import deepcopy
 from typing import Any
 
@@ -177,6 +178,7 @@ Do not write rules about specific answers, sources, dates, or these players' nam
 Do not tell the creator to make clues ambiguous, misleading, or to include the answer.
 If a previous rule clearly backfired, ask to drop it by quoting it exactly.
 If nothing general can be learned this round, return empty lists.
+Each rule must be one complete sentence of at most 170 characters.
 
 Return JSON exactly:
 {{
@@ -187,9 +189,26 @@ Return JSON exactly:
 }}"""
 
 
-def _guard_guidance(rule: str) -> str:
+def _guard_guidance(rule: str, limit: int = 240) -> str:
+    """Normalise a coach rule without cutting it mid-word or mid-sentence."""
     rule = " ".join(str(rule).split()).strip().strip('"')
-    return rule[:180]
+    if len(rule) <= limit:
+        return rule
+    # Prefer keeping whole sentences; otherwise cut at a word boundary.
+    sentences = re.split(r"(?<=[.!?])\s+", rule)
+    out = ""
+    for sentence in sentences:
+        candidate = (out + " " + sentence).strip()
+        if len(candidate) <= limit:
+            out = candidate
+        else:
+            break
+    if out:
+        return out
+    cut = rule[:limit].rsplit(" ", 1)[0].rstrip(" ,;:-'\"")
+    if not cut.endswith((".", "!", "?")):
+        cut += "."
+    return cut
 
 
 def _play_details(puzzle: dict, plays: list[dict], traces: dict[str, list[dict]], depth_by_answer: dict[str, str]) -> dict:

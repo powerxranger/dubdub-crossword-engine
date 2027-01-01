@@ -5,6 +5,7 @@ import pytest
 from crossword.config import BEATS, PERSONAS, TARGET_MAX, TARGET_MIN
 from crossword.feedback import (
     SHARE_STEPS,
+    _guard_guidance,
     _merge_guidance,
     controller_update,
     initial_playbook,
@@ -109,6 +110,19 @@ def test_merge_guidance_dedupes_and_caps_at_eight():
     assert added == ["rule 7", "rule 8", "rule 9"]
     assert len(merged) == 8
     assert merged == ["rule 2", "rule 3", "rule 4", "rule 5", "rule 6", "rule 7", "rule 8", "rule 9"]
+
+
+def test_guard_guidance_never_cuts_a_rule_mid_word():
+    long_rule = " ".join(["word"] * 100)
+    guarded = _guard_guidance(long_rule)
+    assert len(guarded) <= 240
+    assert guarded.endswith(".")
+    assert all(part == "word" for part in guarded.rstrip(".").split(" "))
+    two_sentences = "First sentence is fine. " + "Second sentence " * 30
+    guarded2 = _guard_guidance(two_sentences)
+    assert guarded2 == "First sentence is fine."
+    short = "Keep clues specific and fair."
+    assert _guard_guidance(short) == short
 
 
 class FakeCoach:
