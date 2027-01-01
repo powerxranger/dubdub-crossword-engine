@@ -1,0 +1,250 @@
+{
+  "round": 4,
+  "date": "2026-12-28",
+  "puzzle_id": "round-4",
+  "playbook_before": 3,
+  "playbook_after": 4,
+  "scores": {
+    "sports_fan": 4,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 6
+  },
+  "gave_up": {
+    "sports_fan": true,
+    "entertainment_fan": false,
+    "current_affairs_fan": false
+  },
+  "in_target": {
+    "sports_fan": false,
+    "entertainment_fan": true,
+    "current_affairs_fan": true
+  },
+  "diagnostics": {
+    "solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "errors_vs_mid": {
+      "sports_fan": 1.5,
+      "entertainment_fan": 0.5,
+      "current_affairs_fan": -0.5
+    },
+    "in_target": {
+      "sports_fan": false,
+      "entertainment_fan": true,
+      "current_affairs_fan": true
+    },
+    "quota_total": 8
+  },
+  "numeric_changes": [
+    {
+      "knob": "body_share",
+      "detail": "entertainment 0.75->0.50",
+      "before": 0.75,
+      "after": 0.5,
+      "reason": "out-of-band non-entertainment fans averaged 4.0/8 (need easier); body clues are the fair way to adjust difficulty for non-experts."
+    },
+    {
+      "knob": "body_share",
+      "detail": "current_affairs 0.75->0.50",
+      "before": 0.75,
+      "after": 0.5,
+      "reason": "out-of-band non-current_affairs fans averaged 4.0/8 (need easier); body clues are the fair way to adjust difficulty for non-experts."
+    },
+    {
+      "knob": "familiarity_target",
+      "detail": "sports 1->2",
+      "before": 1,
+      "after": 2,
+      "reason": "sports_fan solved 4/8 (under target): asked for more everyday sports answers"
+    }
+  ],
+  "guidance_changes": {
+    "added": [
+      "For character-based clues, avoid using names that might distract players; instead, focus on the specific action or state described in the text.",
+      "When defining technical or scientific terms, ensure the clue uses the exact terminology found in the article to prevent players from guessing related but incorrect synonyms."
+    ],
+    "removed": []
+  },
+  "coach": {
+    "summary": "Players struggled with character-specific entertainment clues and technical terminology, often guessing based on thematic associations rather than precise definitions. While headline-based clues performed well, body-based clues for niche roles or scientific concepts frequently led to incorrect inferences.",
+    "persona_notes": {
+      "sports_fan": "Struggled with non-sports terminology and gave up when faced with complex technical or character-based clues.",
+      "entertainment_fan": "Correctly identified headline-anchored clues but relied on character names rather than the specific role description provided in the text.",
+      "current_affairs_fan": "Demonstrated the highest success rate by focusing on specific terminology found directly in the text, though still tripped up by sports-specific jargon."
+    },
+    "guidance_add": [
+      "For character-based clues, avoid using names that might distract players; instead, focus on the specific action or state described in the text.",
+      "When defining technical or scientific terms, ensure the clue uses the exact terminology found in the article to prevent players from guessing related but incorrect synonyms."
+    ],
+    "guidance_drop": []
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7A",
+          "guess": "TRANSFER"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "POPCORN"
+        },
+        {
+          "word": "6A",
+          "guess": "ELOIS"
+        },
+        {
+          "word": "1A",
+          "guess": "QUANTA"
+        },
+        {
+          "word": "2D",
+          "guess": "STIMULUS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "POPCORN"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "FRAN"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7A",
+          "guess": "TRANSFER"
+        },
+        {
+          "word": "1A",
+          "guess": "PHOTON"
+        },
+        {
+          "word": "3D",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "2D",
+          "guess": "STIMULUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PIXELS"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SUBSIDIES"
+        },
+        {
+          "word": "6A",
+          "guess": "ELOISE"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7A",
+          "guess": "TRANSFER"
+        },
+        {
+          "word": "1D",
+          "guess": "POPCORN"
+        },
+        {
+          "word": "3D",
+          "guess": "BOWLING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "playbook_before_snapshot": {
+    "version": 3,
+    "topic_quota": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "body_share": {
+      "sports": 0.75,
+      "entertainment": 0.75,
+      "current_affairs": 0.75
+    },
+    "familiarity_target": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "clue_guidance": [
+      "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing.",
+      "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+      "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+      "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition."
+    ]
+  },
+  "playbook_after_snapshot": {
+    "version": 4,
+    "topic_quota": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "body_share": {
+      "sports": 0.75,
+      "entertainment": 0.5,
+      "current_affairs": 0.5
+    },
+    "familiarity_target": {
+      "sports": 2,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "clue_guidance": [
+      "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing.",
+      "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+      "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+      "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition.",
+      "For character-based clues, avoid using names that might distract players; instead, focus on the specific action or state described in the text.",
+      "When defining technical or scientific terms, ensure the clue uses the exact terminology found in the article to prevent players from guessing related but incorrect synonyms."
+    ]
+  }
+}

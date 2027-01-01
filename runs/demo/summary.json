@@ -1,0 +1,197 @@
+{
+  "created_at": "2027-01-01T11:32:19.654382+00:00",
+  "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
+  ],
+  "creator_model": "gemini-3.1-flash-lite",
+  "coach_model": "gemini-3.1-flash-lite",
+  "player_model": "gemini-3.1-flash-lite",
+  "rounds": [
+    {
+      "round": 1,
+      "date": "2026-12-25",
+      "puzzle_id": "round-1",
+      "playbook_before": 0,
+      "playbook_after": 1,
+      "scores": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      },
+      "in_target": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "numeric_changes": [
+        "sports 0.25->0.50",
+        "entertainment 0.25->0.50",
+        "current_affairs 0.25->0.50",
+        "current_affairs 3->2",
+        "entertainment 3->2",
+        "sports 3->2"
+      ],
+      "guidance_added": [
+        "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+        "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing."
+      ]
+    },
+    {
+      "round": 2,
+      "date": "2026-12-26",
+      "puzzle_id": "round-2",
+      "playbook_before": 1,
+      "playbook_after": 2,
+      "scores": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6
+      },
+      "in_target": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": true
+      },
+      "numeric_changes": [
+        "sports 0.50->0.75",
+        "entertainment 0.50->0.75",
+        "current_affairs 0.50->0.75",
+        "entertainment 2->1",
+        "sports 2->1"
+      ],
+      "guidance_added": [
+        "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+        "When writing body clues for entertainment topics, prioritize identifying the subject by their specific role or function within the narrative rather than just their name."
+      ]
+    },
+    {
+      "round": 3,
+      "date": "2026-12-27",
+      "puzzle_id": "round-3",
+      "playbook_before": 2,
+      "playbook_after": 3,
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "in_target": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": true
+      },
+      "numeric_changes": [],
+      "guidance_added": [
+        "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+        "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition."
+      ]
+    },
+    {
+      "round": 4,
+      "date": "2026-12-28",
+      "puzzle_id": "round-4",
+      "playbook_before": 3,
+      "playbook_after": 4,
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "in_target": {
+        "sports_fan": false,
+        "entertainment_fan": true,
+        "current_affairs_fan": true
+      },
+      "numeric_changes": [
+        "entertainment 0.75->0.50",
+        "current_affairs 0.75->0.50",
+        "sports 1->2"
+      ],
+      "guidance_added": [
+        "For character-based clues, avoid using names that might distract players; instead, focus on the specific action or state described in the text.",
+        "When defining technical or scientific terms, ensure the clue uses the exact terminology found in the article to prevent players from guessing related but incorrect synonyms."
+      ]
+    },
+    {
+      "round": 5,
+      "date": "2026-12-29",
+      "puzzle_id": "round-5",
+      "playbook_before": 4,
+      "playbook_after": 5,
+      "scores": {
+        "sports_fan": 7,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 7
+      },
+      "in_target": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "numeric_changes": [
+        "current_affairs 2->1, entertainment 3->4",
+        "entertainment 0.50->0.75",
+        "sports 2->1"
+      ],
+      "guidance_added": [
+        "For entertainment clues, avoid using broad descriptive nouns that could apply to multiple subjects; instead, include a specific detail from the text to narrow the scope.",
+        "When writing body-based clues for non-technical terms, ensure the clue includes a unique context marker from the article to prevent players from guessing common synonyms."
+      ]
+    }
+  ],
+  "final_playbook": {
+    "version": 5,
+    "topic_quota": {
+      "sports": 3,
+      "entertainment": 4,
+      "current_affairs": 1
+    },
+    "body_share": {
+      "sports": 0.75,
+      "entertainment": 0.75,
+      "current_affairs": 0.5
+    },
+    "familiarity_target": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "clue_guidance": [
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing.",
+      "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+      "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+      "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition.",
+      "For character-based clues, avoid using names that might distract players; instead, focus on the specific action or state described in the text.",
+      "When defining technical or scientific terms, ensure the clue uses the exact terminology found in the article to prevent players from guessing related but incorrect synonyms.",
+      "For entertainment clues, avoid using broad descriptive nouns that could apply to multiple subjects; instead, include a specific detail from the text to narrow the scope.",
+      "When writing body-based clues for non-technical terms, ensure the clue includes a unique context marker from the article to prevent players from guessing common synonyms."
+    ]
+  },
+  "llm_stats": {
+    "creator": {
+      "api_calls": 8,
+      "cache_hits": 15,
+      "input_tokens": 48314,
+      "output_tokens": 12355,
+      "errors": 0
+    },
+    "coach": {
+      "api_calls": 3,
+      "cache_hits": 2,
+      "input_tokens": 6883,
+      "output_tokens": 777,
+      "errors": 0
+    },
+    "player": {
+      "api_calls": 71,
+      "cache_hits": 48,
+      "input_tokens": 170114,
+      "output_tokens": 3264,
+      "errors": 0
+    }
+  }
+}

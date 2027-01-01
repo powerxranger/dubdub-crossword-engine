@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-29",
+    "playbook_version": 4,
+    "candidate_count": 40,
+    "layout_nodes": 265,
+    "solutions_found": 6,
+    "layout_score": 60.5643,
+    "depths": {
+      "TEST": "headline",
+      "STUMPS": "body",
+      "PARCEL": "body",
+      "CALENDAR": "headline",
+      "DIP": "headline",
+      "BOUNCER": "body",
+      "THEATRE": "body",
+      "EPIC": "body"
+    },
+    "created_seconds": 43.2,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "TEST",
+        "topic": "sports",
+        "clue": "Cricket match format currently being played by Australia and New Zealand.",
+        "depth": "headline"
+      },
+      {
+        "id": "1D",
+        "answer": "THEATRE",
+        "topic": "entertainment",
+        "clue": "Performance space where actors rely on a fragile pact of silence and focus.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "STUMPS",
+        "topic": "sports",
+        "clue": "Moment when Steve Smith was given out caught behind six minutes before play ended.",
+        "depth": "body"
+      },
+      {
+        "id": "3D",
+        "answer": "CALENDAR",
+        "topic": "current_affairs",
+        "clue": "Publication for 2027 unveiled by the Chief Minister of Gujarat.",
+        "depth": "headline"
+      },
+      {
+        "id": "4A",
+        "answer": "PARCEL",
+        "topic": "current_affairs",
+        "clue": "Shipment unit that a carrier delivered over one million of per day.",
+        "depth": "body"
+      },
+      {
+        "id": "5D",
+        "answer": "EPIC",
+        "topic": "entertainment",
+        "clue": "Sweeping narrative directed by Nitesh Tiwari that grossed over 1900 crore.",
+        "depth": "body"
+      },
+      {
+        "id": "6A",
+        "answer": "DIP",
+        "topic": "entertainment",
+        "clue": "Downward trend in ticket sales mentioned in the film's headline.",
+        "depth": "headline"
+      },
+      {
+        "id": "7A",
+        "answer": "BOUNCER",
+        "topic": "sports",
+        "clue": "Short-pitched delivery from Nathan Smith that led to Cameron Green's dismissal.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "guess": "TEST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states Australia and New Zealand are playing a third Test match."
+      },
+      {
+        "word": "7A",
+        "guess": "BOUNCER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly mentions Cameron Green was dismissed after a hesitant stab at a Nathan Smith bouncer."
+      },
+      {
+        "word": "5D",
+        "guess": "RAMA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The headline mentions the film Ramayana grossed 1907 crore, and it fits the 4-letter requirement."
+      },
+      {
+        "word": "2D",
+        "guess": "STUMPS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The article mentions Steve Smith was given out caught behind six minutes before stumps."
+      },
+      {
+        "word": "6A",
+        "guess": "DIP",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for the Shah Rukh Khan film explicitly mentions a dip in ticket sales."
+      },
+      {
+        "word": "1D",
+        "guess": "THEATRE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The clue describes a performance space, and theatre is the standard term for such a venue."
+      },
+      {
+        "word": "3D",
+        "guess": "CALENDAR",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for story [3] explicitly mentions the Gujarat CM unveiling the state government's 2027 calendar."
+      },
+      {
+        "word": "4A",
+        "guess": "PARCEL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue refers to a shipment unit and UniUni is a delivery business mentioned in the news package."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "5D",
+        "guess": "RAMA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly states that Nitesh Tiwari directed the film Ramayana, which grossed over 1900 crore."
+      },
+      {
+        "word": "1D",
+        "guess": "THEATRE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about Ashutosh Rana explicitly discusses the fragile pact of silence and focus required in live theatre."
+      },
+      {
+        "word": "1A",
+        "guess": "TEST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline mentions Australia and New Zealand playing a third Test match."
+      },
+      {
+        "word": "6A",
+        "guess": "DIP",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the film King explicitly mentions a dip in box office collections."
+      },
+      {
+        "word": "4A",
+        "guess": "PARCEL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 40,
+        "reason": "UniUni is a logistics company and parcel is a common unit for such carriers."
+      },
+      {
+        "word": "7A",
+        "guess": "BUMPER",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 60,
+        "reason": "In cricket, a short-pitched delivery is commonly referred to as a bumper."
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 2,
+        "confidence": 0,
+        "reason": "I am an entertainment fan and have no knowledge of the Gujarat government's 2027 calendar publication."
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 3,
+        "confidence": 0,
+        "reason": "I only have the headline for the Australia vs New Zealand cricket match and do not know the specific details of Steve Smith's dismissal."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3D",
+        "guess": "CALENDAR",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states the Chief Minister of Gujarat unveiled the state government's calendar for 2027."
+      },
+      {
+        "word": "1A",
+        "guess": "TEST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions Australia is playing a third Test match against New Zealand."
+      },
+      {
+        "word": "4A",
+        "guess": "PARCEL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about UniUni explicitly states they delivered over one million parcels per day."
+      },
+      {
+        "word": "5D",
+        "guess": "RAMA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The headline mentions the film Ramayana grossed over 1900 crore, and it fits the 4-letter requirement."
+      },
+      {
+        "word": "6A",
+        "guess": "DIP",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline for the film King explicitly mentions a dip in box office collections."
+      },
+      {
+        "word": "1D",
+        "guess": "THEATRE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue describes a performance space, and 'theatre' fits the 7-letter requirement and context of the actor-related news."
+      },
+      {
+        "word": "7A",
+        "guess": "BOUNCER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "A bouncer is a common short-pitched delivery in cricket that often leads to dismissals."
+      },
+      {
+        "word": "2D",
+        "guess": "STUMPS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue refers to the end of play in a cricket match, and 'stumps' is the standard term for the moment play concludes."
+      }
+    ]
+  }
+}

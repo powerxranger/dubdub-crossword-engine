@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-29",
+  "grid": [
+    "TEST#####",
+    "H#T###C##",
+    "E#U###A##",
+    "A#M###L##",
+    "T#PARCEL#",
+    "R#S###N#E",
+    "E#####DIP",
+    "######A#I",
+    "BOUNCER#C"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "Cricket match format currently being played by Australia and New Zealand.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia battle into third Test lead over New Zealand as Steve Smith makes unbeaten half-century on day four",
+        "url": "https://www.skysports.com/cricket/news/13628263/australia-battle-into-third-test-lead-over-new-zealand-as-steve-smith-makes-unbeaten-half-century-on-day-four",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "THEATRE",
+      "clue": "Performance space where actors rely on a fragile pact of silence and focus.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor Ashutosh Rana halts 'Hamare Ram' show in Raipur over VIP hospitality row",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/29/actor-ashutosh-rana-halts-hamare-ram-show-in-raipur-over-vip-hospitality-row",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "STUMPS",
+      "clue": "Moment when Steve Smith was given out caught behind six minutes before play ended.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia battle into third Test lead over New Zealand as Steve Smith makes unbeaten half-century on day four",
+        "url": "https://www.skysports.com/cricket/news/13628263/australia-battle-into-third-test-lead-over-new-zealand-as-steve-smith-makes-unbeaten-half-century-on-day-four",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "CALENDAR",
+      "clue": "Publication for 2027 unveiled by the Chief Minister of Gujarat.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gujarat CM Unveils State Government’s 2027 Calendar on Mission Viksit Gujarat@2047 Theme",
+        "url": "https://cmogujarat.gov.in/en/latest-news/gujarat-cm-unveils-state-governments-2027-calendar-gandhinagar",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "PARCEL",
+      "clue": "Shipment unit that a carrier delivered over one million of per day.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UniUni winding down business, owes Gofo over $34M",
+        "url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "EPIC",
+      "clue": "Sweeping narrative directed by Nitesh Tiwari that grossed over 1900 crore.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 10 Highest-Grossing Bollywood Films of 2026 at Worldwide Box Office: Ramayana rules with Rs. 1907 crore, King heads for Rs. 500 crore plus final",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/top-10-highest-grossing-bollywood-films-of-2026-at-worldwide-box-office-ramayana-rules-with-rs-1907-crore-king-heads-for-rs-500-crore-final-1407193",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "answer": "DIP",
+      "clue": "Downward trend in ticket sales mentioned in the film's headline.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 6: Shah Rukh Khan-Suhana film nears ₹200 crore despite a dip",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-6-shah-rukh-khan-suhana-khan-film-continues-to-show-dip-collects-198-crore-101798551139802.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "BOUNCER",
+      "clue": "Short-pitched delivery from Nathan Smith that led to Cameron Green's dismissal.",
+      "topic": "sports",
+      "source": {
+        "title": "'Lapses in concentration' prove costly as Green eyes remedies",
+        "url": "https://www.cricket.com.au/news/4628993/cameron-green-allrounder-lapses-in-concentration-leadership-bowling-running-between-wickets-australia-v-new-zealand-test-series-mcg",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "7A",
+          "guess": "BOUNCER"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMA"
+        },
+        {
+          "word": "2D",
+          "guess": "STUMPS"
+        },
+        {
+          "word": "6A",
+          "guess": "DIP"
+        },
+        {
+          "word": "1D",
+          "guess": "THEATRE"
+        },
+        {
+          "word": "3D",
+          "guess": "CALENDAR"
+        },
+        {
+          "word": "4A",
+          "guess": "PARCEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAMA"
+        },
+        {
+          "word": "1D",
+          "guess": "THEATRE"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "6A",
+          "guess": "DIP"
+        },
+        {
+          "word": "4A",
+          "guess": "PARCEL"
+        },
+        {
+          "word": "7A",
+          "guess": "BUMPER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CALENDAR"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "4A",
+          "guess": "PARCEL"
+        },
+        {
+          "word": "5D",
+          "guess": "RAMA"
+        },
+        {
+          "word": "6A",
+          "guess": "DIP"
+        },
+        {
+          "word": "1D",
+          "guess": "THEATRE"
+        },
+        {
+          "word": "7A",
+          "guess": "BOUNCER"
+        },
+        {
+          "word": "2D",
+          "guess": "STUMPS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

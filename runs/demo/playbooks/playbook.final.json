@@ -1,0 +1,28 @@
+{
+  "version": 5,
+  "topic_quota": {
+    "sports": 3,
+    "entertainment": 4,
+    "current_affairs": 1
+  },
+  "body_share": {
+    "sports": 0.75,
+    "entertainment": 0.75,
+    "current_affairs": 0.5
+  },
+  "familiarity_target": {
+    "sports": 1,
+    "entertainment": 1,
+    "current_affairs": 2
+  },
+  "clue_guidance": [
+    "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing.",
+    "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+    "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+    "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition.",
+    "For character-based clues, avoid using names that might distract players; instead, focus on the specific action or state described in the text.",
+    "When defining technical or scientific terms, ensure the clue uses the exact terminology found in the article to prevent players from guessing related but incorrect synonyms.",
+    "For entertainment clues, avoid using broad descriptive nouns that could apply to multiple subjects; instead, include a specific detail from the text to narrow the scope.",
+    "When writing body-based clues for non-technical terms, ensure the clue includes a unique context marker from the article to prevent players from guessing common synonyms."
+  ]
+}

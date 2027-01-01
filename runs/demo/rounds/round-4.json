@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "PIXELS###",
+    "O####U###",
+    "P#S##BOWL",
+    "C#P##S###",
+    "O#I#KING#",
+    "R#N##D###",
+    "N#N#WIDOW",
+    "##E##E###",
+    "#TRANSFER"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PIXELS",
+      "clue": "Nano-sized elements that behave like a superposition of flat lenses.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Quantum science and technology: highlights of 2026",
+        "url": "https://physicsworld.com/a/quantum-science-and-technology-highlights-of-2026/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "POPCORN",
+      "clue": "Warm tub of this snack is enjoyed while watching a good film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 5: Shah Rukh Khan and Suhana Khan's film witnesses 61% Monday dip, crosses ₹180 crore",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-5-shah-rukh-khan-suhana-khan-actioner-sees-62-monday-dip-collects-14-crore-101798446787594.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SUBSIDIES",
+      "clue": "Costly demand payments that Beijing failed to implement to boost economic growth.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China’s Economy: Barely Growing in 2026, Same or Worse in 2027",
+        "url": "https://rhg.com/research/chinas-economy-barely-growing-in-2026-same-or-worse-in-2027/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "SPINNER",
+      "clue": "Bowling role filled by Dan Lawrence during the second Test match.",
+      "topic": "sports",
+      "source": {
+        "title": "Hobart Hurricanes v Melbourne Stars: match preview",
+        "url": "https://www.cricket.com.au/news/4628658/hobart-hurricanes-melbourne-stars-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "BOWL",
+      "clue": "Post-season college football event currently backed by a satirical publication.",
+      "topic": "sports",
+      "source": {
+        "title": "Why The Onion is sponsoring a college football game",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6081336/why-the-onion-is-sponsoring-a-college-football-game",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan starrer that grew four percent at the box office on Sunday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collection Day 4: Shah Rukh Khan starrer grows 4% on Sunday, collects Rs. 36.09 crores",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-collection-day-4-shah-rukh-khan-starrer-grows-4-on-sunday-collects-rs-36-09-crores/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "WIDOW",
+      "clue": "Young woman mourning her late husband in the period drama",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Bridgerton’ boss previews ‘hardcore yearning’ in Francesca and Michaela’s ‘slow burn’ love story (exclusive)",
+        "url": "https://ew.com/bridgerton-season-5-francesca-michaela-love-story-exclusive-photos-12360617",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "TRANSFER",
+      "clue": "Type of window that has become big business for Premier League clubs.",
+      "topic": "sports",
+      "source": {
+        "title": "Transfer window: How loans became big business for Premier League clubs",
+        "url": "https://www.bbc.com/sport/football/articles/c6gmr3140r9zo",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7A",
+          "guess": "TRANSFER"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "1D",
+          "guess": "POPCORN"
+        },
+        {
+          "word": "6A",
+          "guess": "ELOIS"
+        },
+        {
+          "word": "1A",
+          "guess": "QUANTA"
+        },
+        {
+          "word": "2D",
+          "guess": "STIMULUS"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "POPCORN"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "FRAN"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7A",
+          "guess": "TRANSFER"
+        },
+        {
+          "word": "1A",
+          "guess": "PHOTON"
+        },
+        {
+          "word": "3D",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "2D",
+          "guess": "STIMULUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PIXELS"
+        },
+        {
+          "word": "5A",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "SUBSIDIES"
+        },
+        {
+          "word": "6A",
+          "guess": "ELOISE"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7A",
+          "guess": "TRANSFER"
+        },
+        {
+          "word": "1D",
+          "guess": "POPCORN"
+        },
+        {
+          "word": "3D",
+          "guess": "BOWLING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-28",
+    "playbook_version": 3,
+    "candidate_count": 42,
+    "layout_nodes": 28842,
+    "solutions_found": 6,
+    "layout_score": 51.7443,
+    "depths": {
+      "PIXELS": "body",
+      "SUBSIDIES": "body",
+      "BOWL": "body",
+      "KING": "headline",
+      "POPCORN": "body",
+      "TRANSFER": "headline",
+      "SPINNER": "body",
+      "WIDOW": "body"
+    },
+    "created_seconds": 45.4,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "PIXELS",
+        "topic": "current_affairs",
+        "clue": "Nano-sized elements that behave like a superposition of flat lenses.",
+        "depth": "body"
+      },
+      {
+        "id": "1D",
+        "answer": "POPCORN",
+        "topic": "entertainment",
+        "clue": "Warm tub of this snack is enjoyed while watching a good film.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "SUBSIDIES",
+        "topic": "current_affairs",
+        "clue": "Costly demand payments that Beijing failed to implement to boost economic growth.",
+        "depth": "body"
+      },
+      {
+        "id": "3D",
+        "answer": "SPINNER",
+        "topic": "sports",
+        "clue": "Bowling role filled by Dan Lawrence during the second Test match.",
+        "depth": "body"
+      },
+      {
+        "id": "4A",
+        "answer": "BOWL",
+        "topic": "sports",
+        "clue": "Post-season college football event currently backed by a satirical publication.",
+        "depth": "body"
+      },
+      {
+        "id": "5A",
+        "answer": "KING",
+        "topic": "entertainment",
+        "clue": "Shah Rukh Khan starrer that grew four percent at the box office on Sunday.",
+        "depth": "headline"
+      },
+      {
+        "id": "6A",
+        "answer": "WIDOW",
+        "topic": "entertainment",
+        "clue": "Young woman mourning her late husband in the period drama",
+        "depth": "body"
+      },
+      {
+        "id": "7A",
+        "answer": "TRANSFER",
+        "topic": "sports",
+        "clue": "Type of window that has become big business for Premier League clubs.",
+        "depth": "headline"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "4A",
+        "guess": "BOWL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly mentions The Onion is sponsoring a college football bowl game."
+      },
+      {
+        "word": "7A",
+        "guess": "TRANSFER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly discusses how the loan system has become big business for Premier League clubs during the transfer window."
+      },
+      {
+        "word": "5A",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the Shah Rukh Khan film 'King' and its box office performance."
+      },
+      {
+        "word": "1D",
+        "guess": "POPCORN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Popcorn is the classic snack enjoyed while watching a film."
+      },
+      {
+        "word": "6A",
+        "guess": "ELOIS",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 40,
+        "reason": "I am a sports fan and not an expert on Bridgerton, but Eloise is a character in the show."
+      },
+      {
+        "word": "1A",
+        "guess": "QUANTA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 2,
+        "confidence": 80,
+        "reason": "The headline mentions quantum science and technology, and 'quanta' fits the 6-letter requirement for the clue about nano-sized elements."
+      },
+      {
+        "word": "2D",
+        "guess": "STIMULUS",
+        "correct": false,
+        "blank": false,
+        "streak_after": 3,
+        "confidence": 80,
+        "reason": "The headline about China's economy struggling suggests a need for economic stimulus measures."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "1D",
+        "guess": "POPCORN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about Neeshita Nyayapati explicitly mentions enjoying a warm tub of popcorn while watching a good film."
+      },
+      {
+        "word": "5A",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that the Shah Rukh Khan starrer 'King' grew 4% on Sunday."
+      },
+      {
+        "word": "6A",
+        "guess": "FRAN",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article about Bridgerton season 5 explicitly names Francesca as the young widow mourning her late husband."
+      },
+      {
+        "word": "4A",
+        "guess": "BOWL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The Onion is sponsoring a college football bowl game."
+      },
+      {
+        "word": "7A",
+        "guess": "TRANSFER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline explicitly mentions the transfer window as big business for Premier League clubs."
+      },
+      {
+        "word": "1A",
+        "guess": "PHOTON",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The clue refers to quantum science, and photons are the fundamental particles often discussed in the context of quantum optics and lenses."
+      },
+      {
+        "word": "3D",
+        "guess": "SPINNER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "Dan Lawrence is a cricketer and a spinner is a common bowling role in Test matches."
+      },
+      {
+        "word": "2D",
+        "guess": "STIMULUS",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 60,
+        "reason": "The headline mentions China's economy struggling to grow, and stimulus is a common economic term for government spending to boost growth."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "guess": "PIXELS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on quantum science explicitly mentions nano-sized pixels that behave like a superposition of flat lenses."
+      },
+      {
+        "word": "5A",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the Shah Rukh Khan starrer 'King' and its box office performance."
+      },
+      {
+        "word": "2D",
+        "guess": "SUBSIDIES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on China's economy explicitly mentions that Beijing failed to implement costly demand subsidies to boost growth."
+      },
+      {
+        "word": "6A",
+        "guess": "ELOISE",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 80,
+        "reason": "Eloise is a prominent character in Bridgerton, though the clue specifically mentions Francesca's love story."
+      },
+      {
+        "word": "4A",
+        "guess": "BOWL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The Onion is sponsoring a college football bowl game, which fits the 4-letter requirement."
+      },
+      {
+        "word": "7A",
+        "guess": "TRANSFER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The news package explicitly mentions the transfer window as big business for Premier League clubs."
+      },
+      {
+        "word": "1D",
+        "guess": "POPCORN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "Popcorn is the classic snack associated with watching films."
+      },
+      {
+        "word": "3D",
+        "guess": "BOWLING",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 40,
+        "reason": "The clue mentions a bowling role in a cricket context, and while I am not a sports expert, 'BOWLING' fits the length and context of a cricket test match role."
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-27",
+    "playbook_version": 2,
+    "candidate_count": 62,
+    "layout_nodes": 55243,
+    "solutions_found": 6,
+    "layout_score": 58.8771,
+    "depths": {
+      "COPRA": "body",
+      "RADIOLOGY": "body",
+      "SISTERS": "headline",
+      "COMEDIAN": "body",
+      "BOWL": "headline",
+      "TITLE": "body",
+      "STREAK": "body",
+      "AUCTION": "body"
+    },
+    "created_seconds": 10.6,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "COPRA",
+        "topic": "current_affairs",
+        "clue": "This product is used for oil extraction and is prepared by drying the kernel.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "RADIOLOGY",
+        "topic": "current_affairs",
+        "clue": "Medical imaging specialty for which Quantivly provides operational information.",
+        "depth": "body"
+      },
+      {
+        "id": "3D",
+        "answer": "COMEDIAN",
+        "topic": "entertainment",
+        "clue": "Person who wrote on X that those who censor films should be on the Board",
+        "depth": "body"
+      },
+      {
+        "id": "4A",
+        "answer": "BOWL",
+        "topic": "sports",
+        "clue": "Postseason football game won by the UCF team.",
+        "depth": "headline"
+      },
+      {
+        "id": "5D",
+        "answer": "AUCTION",
+        "topic": "sports",
+        "clue": "Competitive process where the Sultans secured Jake Fraser-McGurk for their squad.",
+        "depth": "body"
+      },
+      {
+        "id": "6A",
+        "answer": "SISTERS",
+        "topic": "entertainment",
+        "clue": "Singing siblings from Longding who use Instagram as their stage.",
+        "depth": "headline"
+      },
+      {
+        "id": "7D",
+        "answer": "STREAK",
+        "topic": "entertainment",
+        "clue": "Consecutive record of high international earnings maintained by the actor since 2010.",
+        "depth": "body"
+      },
+      {
+        "id": "8A",
+        "answer": "TITLE",
+        "topic": "sports",
+        "clue": "Trophy won by Spain in a serene manner during the World Cup.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "4A",
+        "guess": "CACTUS",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly states UCF won the Cactus Bowl."
+      },
+      {
+        "word": "5D",
+        "guess": "AUCTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The article explicitly mentions the Sultans bringing Jake Fraser-McGurk away from the IPL auction."
+      },
+      {
+        "word": "8A",
+        "guess": "TITLE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The article mentions Spain won the World Cup, and 'title' fits the 5-letter requirement for the trophy won."
+      },
+      {
+        "word": "6A",
+        "guess": "SISTERS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The headline mentions singing sisters from Longding who use Instagram as their stage."
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 1,
+        "confidence": 0,
+        "reason": "I only saw the headline for the King actor story and do not know who wrote that specific post on X."
+      },
+      {
+        "word": "2D",
+        "guess": "RADIOLOGY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Quantivly is a known company that provides operational analytics for radiology departments."
+      },
+      {
+        "word": "1A",
+        "guess": "COPRA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Copra is the dried kernel of the coconut used for oil extraction."
+      },
+      {
+        "word": "7D",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 1,
+        "confidence": 0,
+        "reason": "I am a sports fan and do not have information about the international earnings record of an actor since 2010."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3D",
+        "guess": "KAMRA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly mentions Kunal Kamra wrote on X that those who censor films should be on the Board."
+      },
+      {
+        "word": "6A",
+        "guess": "WANJENS",
+        "correct": false,
+        "blank": false,
+        "streak_after": 2,
+        "confidence": 90,
+        "reason": "The article identifies the singing sisters from Longding as Singka, Ngamjen, and Lily Wanjen."
+      },
+      {
+        "word": "4A",
+        "guess": "BOWL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly states UCF won a bowl game."
+      },
+      {
+        "word": "7D",
+        "guess": "STREAK",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly mentions Shah Rukh Khan has maintained a fifteen-film streak of grossing over USD 10 million overseas since 2010."
+      },
+      {
+        "word": "5D",
+        "guess": "AUCTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The PSL salaries article discusses player spending, and an auction is the standard competitive process for teams to acquire players."
+      },
+      {
+        "word": "8A",
+        "guess": "TITLE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue refers to the trophy won by Spain, which is a title in the context of the World Cup."
+      },
+      {
+        "word": "1A",
+        "guess": "COPRA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Copra is the dried kernel of the coconut used for oil extraction."
+      },
+      {
+        "word": "2D",
+        "guess": "RADIOLOGY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "Radiology is the standard medical imaging specialty that fits the 9-letter requirement for the grid."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "guess": "COPRA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on the coconut sector explicitly states that milling copra is used for oil extraction."
+      },
+      {
+        "word": "2D",
+        "guess": "RADIOLOGY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on Quantivly explicitly states it is an imaging provider of information about radiology operations."
+      },
+      {
+        "word": "4A",
+        "guess": "BOWL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline states UCF football scored a big bowl win."
+      },
+      {
+        "word": "5D",
+        "guess": "AUCTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The Pakistan Super League (PSL) uses an auction process to secure players for squads."
+      },
+      {
+        "word": "6A",
+        "guess": "SISTERS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The headline mentions singing sisters from Longding who use Instagram as their stage."
+      },
+      {
+        "word": "8A",
+        "guess": "STILL",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 60,
+        "reason": "The clue mentions a serene manner, and 'still' fits the 5-letter requirement for the trophy context."
+      },
+      {
+        "word": "7D",
+        "guess": "STREAK",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The clue refers to a consecutive record of high international earnings, and 'streak' fits the 6-letter requirement."
+      },
+      {
+        "word": "3D",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 1,
+        "confidence": 0,
+        "reason": "I do not have information about a specific person who wrote on X regarding film censorship in the provided news package."
+      }
+    ]
+  }
+}

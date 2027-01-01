@@ -1,0 +1,19 @@
+{
+  "version": 0,
+  "topic_quota": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 2
+  },
+  "body_share": {
+    "sports": 0.25,
+    "entertainment": 0.25,
+    "current_affairs": 0.25
+  },
+  "familiarity_target": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3
+  },
+  "clue_guidance": []
+}

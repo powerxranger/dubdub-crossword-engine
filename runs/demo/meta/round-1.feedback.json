@@ -1,0 +1,264 @@
+{
+  "round": 1,
+  "date": "2026-12-25",
+  "puzzle_id": "round-1",
+  "playbook_before": 0,
+  "playbook_after": 1,
+  "scores": {
+    "sports_fan": 8,
+    "entertainment_fan": 8,
+    "current_affairs_fan": 8
+  },
+  "gave_up": {
+    "sports_fan": false,
+    "entertainment_fan": false,
+    "current_affairs_fan": false
+  },
+  "in_target": {
+    "sports_fan": false,
+    "entertainment_fan": false,
+    "current_affairs_fan": false
+  },
+  "diagnostics": {
+    "solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "errors_vs_mid": {
+      "sports_fan": -2.5,
+      "entertainment_fan": -2.5,
+      "current_affairs_fan": -2.5
+    },
+    "in_target": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "quota_total": 8
+  },
+  "numeric_changes": [
+    {
+      "knob": "body_share",
+      "detail": "sports 0.25->0.50",
+      "before": 0.25,
+      "after": 0.5,
+      "reason": "out-of-band non-sports fans averaged 8.0/8 (need harder); body clues are the fair way to adjust difficulty for non-experts."
+    },
+    {
+      "knob": "body_share",
+      "detail": "entertainment 0.25->0.50",
+      "before": 0.25,
+      "after": 0.5,
+      "reason": "out-of-band non-entertainment fans averaged 8.0/8 (need harder); body clues are the fair way to adjust difficulty for non-experts."
+    },
+    {
+      "knob": "body_share",
+      "detail": "current_affairs 0.25->0.50",
+      "before": 0.25,
+      "after": 0.5,
+      "reason": "out-of-band non-current_affairs fans averaged 8.0/8 (need harder); body clues are the fair way to adjust difficulty for non-experts."
+    },
+    {
+      "knob": "familiarity_target",
+      "detail": "current_affairs 3->2",
+      "before": 3,
+      "after": 2,
+      "reason": "current_affairs_fan solved 8/8 (over target): asked for more niche current_affairs answers"
+    },
+    {
+      "knob": "familiarity_target",
+      "detail": "entertainment 3->2",
+      "before": 3,
+      "after": 2,
+      "reason": "entertainment_fan solved 8/8 (over target): asked for more niche entertainment answers"
+    },
+    {
+      "knob": "familiarity_target",
+      "detail": "sports 3->2",
+      "before": 3,
+      "after": 2,
+      "reason": "sports_fan solved 8/8 (over target): asked for more niche sports answers"
+    }
+  ],
+  "guidance_changes": {
+    "added": [
+      "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing."
+    ],
+    "removed": []
+  },
+  "coach": {
+    "summary": "All players successfully solved every clue, indicating that the current balance of headline-based and body-based clues is highly effective. The reliance on explicit keywords from headlines and clear definitions in the body text allowed for consistent performance across all three personas.",
+    "persona_notes": {
+      "sports_fan": "The player successfully leveraged both headline keywords and specific athlete names to solve all sports-related clues.",
+      "entertainment_fan": "The player effectively used headline context to identify film-related answers and general definitions for artistic terms.",
+      "current_affairs_fan": "The player demonstrated strong proficiency in connecting technical body-text definitions to their respective current affairs topics."
+    },
+    "guidance_add": [
+      "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing."
+    ],
+    "guidance_drop": []
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "JAVELIN"
+        },
+        {
+          "word": "4D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOALS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRENDS"
+        },
+        {
+          "word": "8A",
+          "guess": "PORTALS"
+        },
+        {
+          "word": "6D",
+          "guess": "POET"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDBOXES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRENDS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOALS"
+        },
+        {
+          "word": "6D",
+          "guess": "POET"
+        },
+        {
+          "word": "5A",
+          "guess": "JAVELIN"
+        },
+        {
+          "word": "8A",
+          "guess": "PORTALS"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDBOXES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDBOXES"
+        },
+        {
+          "word": "8A",
+          "guess": "PORTALS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOALS"
+        },
+        {
+          "word": "4D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "5A",
+          "guess": "JAVELIN"
+        },
+        {
+          "word": "7A",
+          "guess": "TRENDS"
+        },
+        {
+          "word": "6D",
+          "guess": "POET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  "playbook_before_snapshot": {
+    "version": 0,
+    "topic_quota": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "body_share": {
+      "sports": 0.25,
+      "entertainment": 0.25,
+      "current_affairs": 0.25
+    },
+    "familiarity_target": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 3
+    },
+    "clue_guidance": []
+  },
+  "playbook_after_snapshot": {
+    "version": 1,
+    "topic_quota": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "body_share": {
+      "sports": 0.5,
+      "entertainment": 0.5,
+      "current_affairs": 0.5
+    },
+    "familiarity_target": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 2
+    },
+    "clue_guidance": [
+      "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing."
+    ]
+  }
+}
