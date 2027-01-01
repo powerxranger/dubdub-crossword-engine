@@ -11,8 +11,11 @@ load_dotenv(ROOT / ".env")
 
 DATA_DIR = ROOT / "data"
 NEWS_DIR = DATA_DIR / "news"
-CACHE_DIR = Path(os.getenv("CROSSWORD_CACHE_DIR", ROOT / ".cache"))
-LLM_CACHE_DIR = CACHE_DIR / "llm"
+# LLM responses used by the recorded runs are committed here so a fresh clone can
+# replay demo/final/baseline with zero API calls. Point CROSSWORD_CACHE_DIR elsewhere
+# (or delete the files) to force live model calls.
+CACHE_DIR = Path(os.getenv("CROSSWORD_CACHE_DIR", DATA_DIR / "llm_cache"))
+LLM_CACHE_DIR = CACHE_DIR
 OUTPUT_DIR = ROOT / "output"
 RUNS_DIR = ROOT / "runs"
 
