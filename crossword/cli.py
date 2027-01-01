@@ -85,6 +85,22 @@ def cmd_show(args) -> int:
     return 0
 
 
+def cmd_compare(args) -> int:
+    from .runner import compare_summaries, render_comparison_table, write_json
+
+    final_path = Path(args.final)
+    baseline_path = Path(args.baseline)
+    if not final_path.exists() or not baseline_path.exists():
+        print("missing summary file; run `python -m crossword final ...` and `python -m crossword baseline ...` first")
+        return 1
+    final_summary = json.loads(final_path.read_text(encoding="utf-8"))
+    baseline_summary = json.loads(baseline_path.read_text(encoding="utf-8"))
+    cmp = compare_summaries(final_summary, baseline_summary)
+    write_json(final_path.parent / "baseline_comparison.json", cmp)
+    print(render_comparison_table(cmp))
+    return 0
+
+
 def cmd_news(args) -> int:
     from .news import fetch_news
 
@@ -130,6 +146,11 @@ def build_parser() -> argparse.ArgumentParser:
     n.add_argument("--date", required=True)
     n.add_argument("--force", action="store_true")
     n.set_defaults(func=cmd_news)
+
+    c = sub.add_parser("compare", help="compare final and baseline summaries on the same days")
+    c.add_argument("--final", default="runs/final/summary.json")
+    c.add_argument("--baseline", default="runs/baseline/summary.json")
+    c.set_defaults(func=cmd_compare)
     return p
 
 

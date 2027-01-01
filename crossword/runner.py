@@ -271,3 +271,63 @@ def run_baseline(
     }
     write_json(out / "summary.json", summary)
     return summary
+
+
+def compare_summaries(final_summary: dict, baseline_summary: dict) -> dict:
+    """Pair the frozen final run with the untrained v0 baseline on the same news days."""
+    base_by_date = {r["news_date"]: r for r in baseline_summary.get("rounds", [])}
+    rows = []
+    for fr in final_summary.get("rounds", []):
+        br = base_by_date.get(fr["news_date"], {})
+        rows.append(
+            {
+                "news_date": fr["news_date"],
+                "final": fr["scores"],
+                "baseline": br.get("scores", {}),
+                "final_in_target": fr.get("in_target_count", 0),
+                "baseline_in_target": br.get("in_target_count", 0),
+            }
+        )
+
+    def total(summary: dict, persona: str) -> int:
+        return sum(int(r["scores"].get(persona, 0)) for r in summary.get("rounds", []))
+
+    personas = list(PERSONAS)
+    out = {
+        "dates": final_summary.get("dates", []),
+        "baseline_playbook_version": baseline_summary.get("playbook_version", 0),
+        "final_playbook_version": final_summary.get("playbook_version"),
+        "rows": rows,
+        "baseline_in_target": sum(int(r.get("in_target_count", 0)) for r in baseline_summary.get("rounds", [])),
+        "final_in_target": sum(int(r.get("in_target_count", 0)) for r in final_summary.get("rounds", [])),
+        "baseline_totals": {p: total(baseline_summary, p) for p in personas},
+        "final_totals": {p: total(final_summary, p) for p in personas},
+        "baseline_mean": {
+            p: round(total(baseline_summary, p) / max(1, len(baseline_summary.get("rounds", []))), 2) for p in personas
+        },
+        "final_mean": {
+            p: round(total(final_summary, p) / max(1, len(final_summary.get("rounds", []))), 2) for p in personas
+        },
+    }
+    return out
+
+
+def render_comparison_table(cmp: dict) -> str:
+    lines = [
+        "| News date | Final creator (learned) | Untrained v0 baseline |",
+        "|---|---|---|",
+    ]
+    for r in cmp["rows"]:
+        f = r["final"]
+        b = r["baseline"]
+        lines.append(
+            f"| {r['news_date']} | S {f.get('sports_fan', '?')} / E {f.get('entertainment_fan', '?')} / "
+            f"C {f.get('current_affairs_fan', '?')} ({r['final_in_target']}/3 in target) | "
+            f"S {b.get('sports_fan', '?')} / E {b.get('entertainment_fan', '?')} / "
+            f"C {b.get('current_affairs_fan', '?')} ({r['baseline_in_target']}/3 in target) |"
+        )
+    lines.append("")
+    lines.append(
+        f"Persona-days inside the 5-6 target band: final **{cmp['final_in_target']}/9** vs untrained baseline **{cmp['baseline_in_target']}/9**."
+    )
+    return "\n".join(lines)
