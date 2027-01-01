@@ -156,6 +156,11 @@ def test_body_targets_rounding_and_depths_follow_class():
     pb["topic_quota"] = {"sports": 3, "entertainment": 3, "current_affairs": 2}
     bt = body_targets(pb)
     assert bt == {"sports": 1, "entertainment": 2, "current_affairs": 2}
+    # 0.75 of a three-word beat is 2 body-only words, not all 3 (1.0 is the all-body step).
+    pb["body_share"] = {"sports": 0.75, "entertainment": 0.75, "current_affairs": 0.75}
+    assert body_targets(pb) == {"sports": 2, "entertainment": 2, "current_affairs": 2}
+    pb["body_share"] = {"sports": 1.0, "entertainment": 0.0, "current_affairs": 0.5}
+    assert body_targets(pb) == {"sports": 3, "entertainment": 0, "current_affairs": 1}
     placements = [
         {"answer": "A", "topic": "sports", "candidate": {"in_headline": True}},
         {"answer": "B", "topic": "sports", "candidate": {"in_headline": False}},

@@ -1,0 +1,233 @@
+{
+  "round": 3,
+  "date": "2026-12-27",
+  "puzzle_id": "round-3",
+  "playbook_before": 2,
+  "playbook_after": 3,
+  "scores": {
+    "sports_fan": 5,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 6
+  },
+  "gave_up": {
+    "sports_fan": false,
+    "entertainment_fan": false,
+    "current_affairs_fan": false
+  },
+  "in_target": {
+    "sports_fan": true,
+    "entertainment_fan": true,
+    "current_affairs_fan": true
+  },
+  "diagnostics": {
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "errors_vs_mid": {
+      "sports_fan": 0.5,
+      "entertainment_fan": -0.5,
+      "current_affairs_fan": -0.5
+    },
+    "in_target": {
+      "sports_fan": true,
+      "entertainment_fan": true,
+      "current_affairs_fan": true
+    },
+    "quota_total": 8
+  },
+  "numeric_changes": [],
+  "guidance_changes": {
+    "added": [
+      "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+      "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition."
+    ],
+    "removed": [
+      "When writing body clues for entertainment topics, prioritize identifying the subject by their specific role or function within the narrative rather than just their name."
+    ]
+  },
+  "coach": {
+    "summary": "Players struggled with entertainment clues that relied on specific social media posts or niche actor records not clearly linked to the primary subject. While headline-based clues were generally successful, body-based clues for entertainment topics need more context to bridge the gap for non-specialist readers.",
+    "persona_notes": {
+      "sports_fan": "Struggled with entertainment-specific trivia that lacked sufficient context within the provided text.",
+      "entertainment_fan": "Correctly identified the actor's record but was misled by clues that focused on specific names rather than roles.",
+      "current_affairs_fan": "Performed well on factual topics but failed to infer the correct answer when the clue relied on subjective descriptors like 'serene'."
+    },
+    "guidance_add": [
+      "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+      "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition."
+    ],
+    "guidance_drop": [
+      "When writing body clues for entertainment topics, prioritize identifying the subject by their specific role or function within the narrative rather than just their name."
+    ]
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CACTUS"
+        },
+        {
+          "word": "5D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "8A",
+          "guess": "TITLE"
+        },
+        {
+          "word": "6A",
+          "guess": "SISTERS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "RADIOLOGY"
+        },
+        {
+          "word": "1A",
+          "guess": "COPRA"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KAMRA"
+        },
+        {
+          "word": "6A",
+          "guess": "WANJENS"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7D",
+          "guess": "STREAK"
+        },
+        {
+          "word": "5D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "8A",
+          "guess": "TITLE"
+        },
+        {
+          "word": "1A",
+          "guess": "COPRA"
+        },
+        {
+          "word": "2D",
+          "guess": "RADIOLOGY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COPRA"
+        },
+        {
+          "word": "2D",
+          "guess": "RADIOLOGY"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "5D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "6A",
+          "guess": "SISTERS"
+        },
+        {
+          "word": "8A",
+          "guess": "STILL"
+        },
+        {
+          "word": "7D",
+          "guess": "STREAK"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "playbook_before_snapshot": {
+    "version": 2,
+    "topic_quota": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "body_share": {
+      "sports": 0.75,
+      "entertainment": 0.75,
+      "current_affairs": 0.75
+    },
+    "familiarity_target": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "clue_guidance": [
+      "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing.",
+      "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+      "When writing body clues for entertainment topics, prioritize identifying the subject by their specific role or function within the narrative rather than just their name."
+    ]
+  },
+  "playbook_after_snapshot": {
+    "version": 3,
+    "topic_quota": {
+      "sports": 3,
+      "entertainment": 3,
+      "current_affairs": 2
+    },
+    "body_share": {
+      "sports": 0.75,
+      "entertainment": 0.75,
+      "current_affairs": 0.75
+    },
+    "familiarity_target": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 2
+    },
+    "clue_guidance": [
+      "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+      "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing.",
+      "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+      "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+      "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition."
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-25",
+    "playbook_version": 0,
+    "candidate_count": 38,
+    "layout_nodes": 6151,
+    "solutions_found": 6,
+    "layout_score": 71.7457,
+    "depths": {
+      "KING": "headline",
+      "GOALS": "headline",
+      "JAVELIN": "body",
+      "SANDBOXES": "body",
+      "PORTALS": "headline",
+      "TENNIS": "headline",
+      "TRENDS": "headline",
+      "POET": "body"
+    },
+    "created_seconds": 0.5,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "KING",
+        "topic": "entertainment",
+        "clue": "Shah Rukh Khan starrer currently playing in theaters.",
+        "depth": "headline"
+      },
+      {
+        "id": "2D",
+        "answer": "GOALS",
+        "topic": "sports",
+        "clue": "Scoring units tallied in a historic Division One match record.",
+        "depth": "headline"
+      },
+      {
+        "id": "3D",
+        "answer": "SANDBOXES",
+        "topic": "current_affairs",
+        "clue": "Controlled environments used to test specific products before full regulatory implementation.",
+        "depth": "body"
+      },
+      {
+        "id": "4D",
+        "answer": "TENNIS",
+        "topic": "sports",
+        "clue": "Sport played with a racket mentioned in the headline.",
+        "depth": "headline"
+      },
+      {
+        "id": "5A",
+        "answer": "JAVELIN",
+        "topic": "sports",
+        "clue": "Sporting discipline in which Neeraj Chopra is a defending champion.",
+        "depth": "body"
+      },
+      {
+        "id": "6D",
+        "answer": "POET",
+        "topic": "entertainment",
+        "clue": "A writer who creates verses and is celebrated for artistic expression",
+        "depth": "body"
+      },
+      {
+        "id": "7A",
+        "answer": "TRENDS",
+        "topic": "entertainment",
+        "clue": "Early box office patterns for a new film release.",
+        "depth": "headline"
+      },
+      {
+        "id": "8A",
+        "answer": "PORTALS",
+        "topic": "current_affairs",
+        "clue": "Digital gateways launched by the Gujarat Chief Minister on Good Governance Day.",
+        "depth": "headline"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the Shah Rukh Khan starrer 'King' is in theaters."
+      },
+      {
+        "word": "5A",
+        "guess": "JAVELIN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "Neeraj Chopra is a world-famous javelin thrower and the article explicitly mentions him as the defending champion in men's javelin."
+      },
+      {
+        "word": "4D",
+        "guess": "TENNIS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly discusses the tennis racket test challenge."
+      },
+      {
+        "word": "2D",
+        "guess": "GOALS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the 1963 Boxing Day matches explicitly mentions that 66 goals were scored."
+      },
+      {
+        "word": "7A",
+        "guess": "TRENDS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for story [7] explicitly mentions 'Early Box Office Trends'."
+      },
+      {
+        "word": "8A",
+        "guess": "PORTALS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline explicitly mentions the launch of G3 Prime and SPIPA Portals on Good Governance Day."
+      },
+      {
+        "word": "6D",
+        "guess": "POET",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "A poet is a writer who creates verses and is celebrated for artistic expression."
+      },
+      {
+        "word": "3D",
+        "guess": "SANDBOXES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "In technology and governance contexts, sandboxes are controlled environments used for testing products before full regulatory implementation."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "1A",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that the Shah Rukh Khan starrer currently in theaters is titled King."
+      },
+      {
+        "word": "4D",
+        "guess": "TENNIS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions a 'tennis racket mom'."
+      },
+      {
+        "word": "7A",
+        "guess": "TRENDS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly discusses early box office trends for the Shah Rukh Khan film King."
+      },
+      {
+        "word": "2D",
+        "guess": "GOALS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for story [2] explicitly mentions that 66 goals were scored in a Division One match."
+      },
+      {
+        "word": "6D",
+        "guess": "POET",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "Sarojini Naidu is famously referred to as a poet in the article about M.S. Subbulakshmi."
+      },
+      {
+        "word": "5A",
+        "guess": "JAVELIN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "Neeraj Chopra is a famous Indian athlete known for winning gold in the javelin throw."
+      },
+      {
+        "word": "8A",
+        "guess": "PORTALS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the launch of e-Asset, G3 Prime, and SPIPA portals."
+      },
+      {
+        "word": "3D",
+        "guess": "SANDBOXES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The term sandboxes is commonly used in technology and governance to describe controlled environments for testing new products or policies."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the Shah Rukh Khan starrer 'King' currently in theaters."
+      },
+      {
+        "word": "3D",
+        "guess": "SANDBOXES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on AI in the UAE explicitly mentions using regulatory sandboxes to test products."
+      },
+      {
+        "word": "8A",
+        "guess": "PORTALS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly mentions the launch of several digital portals by the Gujarat Chief Minister on Good Governance Day."
+      },
+      {
+        "word": "2D",
+        "guess": "GOALS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions that 66 goals were scored in a Division One match."
+      },
+      {
+        "word": "4D",
+        "guess": "TENNIS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for story [4] explicitly mentions 'tennis racket mom'."
+      },
+      {
+        "word": "5A",
+        "guess": "JAVELIN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "Neeraj Chopra is a world-renowned javelin thrower and defending Olympic champion."
+      },
+      {
+        "word": "7A",
+        "guess": "TRENDS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for the Shah Rukh Khan film explicitly mentions early box office trends."
+      },
+      {
+        "word": "6D",
+        "guess": "POET",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "A poet is a writer who creates verses and is celebrated for artistic expression."
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "topic_quota": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 2
+  },
+  "body_share": {
+    "sports": 0.75,
+    "entertainment": 0.75,
+    "current_affairs": 0.75
+  },
+  "familiarity_target": {
+    "sports": 1,
+    "entertainment": 1,
+    "current_affairs": 2
+  },
+  "clue_guidance": [
+    "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+    "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing.",
+    "For body-based clues involving specific roles or professions, ensure the clue includes a unique descriptor from the text to distinguish it from broader categories.",
+    "For entertainment clues, avoid relying on specific social media posts or niche records unless the subject's name is explicitly provided in the clue.",
+    "When writing body-based clues, avoid using subjective adjectives that do not directly describe the answer's function or definition."
+  ]
+}

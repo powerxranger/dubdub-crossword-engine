@@ -188,6 +188,7 @@ def solve_layout(
     priorities: dict[str, float] | None = None,
     *,
     body_targets: dict[str, int] | None = None,
+    relaxed_classes: bool = False,
     seed: int = 0,
     max_solutions: int = 8,
     node_limit: int = 40000,
@@ -198,8 +199,10 @@ def solve_layout(
     candidates: dicts with at least answer, topic, and optionally quality/familiarity.
     priorities: answer -> score (higher is better).
     body_targets: optional per-beat count of selected words whose answer is NOT in the
-        article headline (``in_headline`` false). When given, exactly that many
-        body-only words and quota-body_targets headline words are selected per beat.
+        article headline (``in_headline`` false). By default exactly that many body-only
+        words and quota-body_targets headline words are selected per beat. With
+        ``relaxed_classes`` the body-target is a minimum: extra body-only words may fill
+        headline slots (used only as a fallback when an exact mix cannot be packed).
     """
     # Unique answers, legal length, allowed topics, sorted deterministically.
     by_answer: dict[str, dict] = {}
@@ -225,15 +228,19 @@ def solve_layout(
         return "headline" if c.get("in_headline") else "body"
 
     class_targets: dict[str, dict[str, int]] | None = None
+    class_caps: dict[str, dict[str, int]] | None = None
     if body_targets is not None:
         class_targets = {}
+        class_caps = {}
         for t, total in quota.items():
             body_need = int(body_targets.get(t, 0))
             head_need = int(total) - body_need
             if body_need < 0 or head_need < 0:
                 raise LayoutError(f"invalid body_targets for {t}: {body_need} of {total}")
             class_targets[t] = {"headline": head_need, "body": body_need}
-            for cls, need in class_targets[t].items():
+            # Exact mode caps both classes; relaxed mode lets body-only words take extra slots.
+            class_caps[t] = {"headline": head_need, "body": int(total) if relaxed_classes else body_need}
+            for cls, need in (("headline", head_need), ("body", body_need)):
                 have = sum(1 for c in pool if c["topic"] == t and klass(c) == cls)
                 if have < need:
                     raise LayoutError(
@@ -266,7 +273,7 @@ def solve_layout(
         t = c["topic"]
         if counts[t] >= quota[t]:
             return False
-        if class_targets is not None and class_counts[t][klass(c)] >= class_targets[t][klass(c)]:
+        if class_caps is not None and class_counts[t][klass(c)] >= class_caps[t][klass(c)]:
             return False
         return True
 
@@ -274,18 +281,21 @@ def solve_layout(
         for t, need in quota.items():
             if counts[t] > need:
                 return False
-            if counts[t] < need:
-                available = sum(1 for c in pool if c["topic"] == t and c["answer"] not in used)
-                if available < need - counts[t]:
-                    return False
+            remaining_slots = need - counts[t]
+            if remaining_slots <= 0:
+                continue
+            unused = [c for c in pool if c["topic"] == t and c["answer"] not in used]
+            if len(unused) < remaining_slots:
+                return False
             if class_targets is not None:
-                for cls, cls_need in class_targets[t].items():
-                    deficit = cls_need - class_counts[t][cls]
-                    if deficit > 0:
-                        available = sum(
-                            1 for c in pool if c["topic"] == t and c["answer"] not in used and klass(c) == cls
-                        )
-                        if available < deficit:
+                if relaxed_classes:
+                    body_deficit = class_targets[t]["body"] - class_counts[t]["body"]
+                    if body_deficit > 0 and sum(1 for c in unused if klass(c) == "body") < body_deficit:
+                        return False
+                else:
+                    for cls, cls_need in class_targets[t].items():
+                        deficit = cls_need - class_counts[t][cls]
+                        if deficit > 0 and sum(1 for c in unused if klass(c) == cls) < deficit:
                             return False
         return True
 
@@ -311,9 +321,12 @@ def solve_layout(
     def dfs() -> None:
         nonlocal nodes, stop
         if stop or len(placed) == TOTAL_WORDS:
-            classes_ok = class_targets is None or all(
-                class_counts[t] == class_targets[t] for t in quota
-            )
+            if class_targets is None:
+                classes_ok = True
+            elif relaxed_classes:
+                classes_ok = all(class_counts[t]["body"] >= class_targets[t]["body"] for t in quota)
+            else:
+                classes_ok = all(class_counts[t] == class_targets[t] for t in quota)
             if (
                 len(placed) == TOTAL_WORDS
                 and all(counts[t] == quota[t] for t in quota)

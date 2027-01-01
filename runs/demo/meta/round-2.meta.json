@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-26",
+    "playbook_version": 1,
+    "candidate_count": 41,
+    "layout_nodes": 2912,
+    "solutions_found": 6,
+    "layout_score": 66.8943,
+    "depths": {
+      "PROTEST": "headline",
+      "SPINNER": "body",
+      "BUDGET": "body",
+      "SENATE": "body",
+      "ELECTION": "headline",
+      "SURGEON": "body",
+      "TOSS": "headline",
+      "PITCH": "body"
+    },
+    "created_seconds": 0.3,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "PROTEST",
+        "topic": "entertainment",
+        "clue": "Action taken by Hindu groups against the film King in Madhya Pradesh.",
+        "depth": "headline"
+      },
+      {
+        "id": "1D",
+        "answer": "PITCH",
+        "topic": "sports",
+        "clue": "Green-tinged surface prepared by curator Matt Page for the Boxing Day test.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "TOSS",
+        "topic": "sports",
+        "clue": "What did New Zealand win against Australia?",
+        "depth": "headline"
+      },
+      {
+        "id": "3D",
+        "answer": "SPINNER",
+        "topic": "sports",
+        "clue": "Role performed by Dan Lawrence while taking three wickets for England.",
+        "depth": "body"
+      },
+      {
+        "id": "4D",
+        "answer": "ELECTION",
+        "topic": "current_affairs",
+        "clue": "Event in which Serbian citizens vote for a new national leader.",
+        "depth": "headline"
+      },
+      {
+        "id": "5A",
+        "answer": "SENATE",
+        "topic": "current_affairs",
+        "clue": "Legislative chamber where Peggy Flanagan became the first Native American woman to serve.",
+        "depth": "body"
+      },
+      {
+        "id": "6A",
+        "answer": "BUDGET",
+        "topic": "entertainment",
+        "clue": "The production cost of the Shah Rukh Khan starrer is four hundred fifty crore.",
+        "depth": "body"
+      },
+      {
+        "id": "7A",
+        "answer": "SURGEON",
+        "topic": "entertainment",
+        "clue": "Richard Kimble is a respected Chicago medical professional wrongly convicted of murder.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "2D",
+        "guess": "TOSS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states New Zealand won the toss against Australia."
+      },
+      {
+        "word": "1D",
+        "guess": "PITCH",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly mentions the green-tinged pitch prepared by curator Matt Page for the Boxing Day test."
+      },
+      {
+        "word": "1A",
+        "guess": "PROTEST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The headline explicitly states that Hindu groups in MP are protesting the film King."
+      },
+      {
+        "word": "3D",
+        "guess": "SPINNER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The article explicitly mentions Dan Lawrence as a part-time spinner who took three wickets."
+      },
+      {
+        "word": "4D",
+        "guess": "ELECTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions Serbia heading to a presidential election."
+      },
+      {
+        "word": "7A",
+        "guess": "FUGITIVE",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 95,
+        "reason": "Richard Kimble is the protagonist of the classic thriller The Fugitive."
+      },
+      {
+        "word": "6A",
+        "guess": "BUDGET",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 40,
+        "reason": "The clue refers to the production cost of the film King, which is often referred to as the film's budget."
+      },
+      {
+        "word": "5A",
+        "guess": "SENATE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Peggy Flanagan served in the Minnesota Senate, which fits the 6-letter requirement."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "1A",
+        "guess": "PROTEST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly mentions that Hindu groups in Madhya Pradesh staged protests against the film King."
+      },
+      {
+        "word": "2D",
+        "guess": "TOSS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly states that New Zealand won the toss against Australia."
+      },
+      {
+        "word": "7A",
+        "guess": "SURGEON",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the best thrillers explicitly identifies Richard Kimble as a respected Chicago surgeon."
+      },
+      {
+        "word": "6A",
+        "guess": "BUDGET",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states the film King was made on a humongous budget of 450 crores."
+      },
+      {
+        "word": "4D",
+        "guess": "ELECTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline explicitly mentions Serbia heading to a presidential election."
+      },
+      {
+        "word": "1D",
+        "guess": "PITCH",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The clue refers to the surface for the Boxing Day test, which is a cricket pitch."
+      },
+      {
+        "word": "3D",
+        "guess": "BOWLER",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 60,
+        "reason": "The headline mentions England's cricket test, and a player taking wickets is typically a bowler."
+      },
+      {
+        "word": "5A",
+        "guess": "SENATE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "Peggy Flanagan is a prominent political figure and the Senate is the legislative chamber where such historic milestones are often achieved."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "4D",
+        "guess": "ELECTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that Serbia is heading to the polls for a presidential election."
+      },
+      {
+        "word": "5A",
+        "guess": "SENATE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states Peggy Flanagan was the first Native American woman elected to the U.S. Senate."
+      },
+      {
+        "word": "1A",
+        "guess": "PROTEST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline explicitly mentions Hindu groups in MP protesting the film King."
+      },
+      {
+        "word": "2D",
+        "guess": "TOSS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly states New Zealand won the toss against Australia."
+      },
+      {
+        "word": "7A",
+        "guess": "FUGITIVE",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "Richard Kimble is the protagonist of the classic thriller The Fugitive."
+      },
+      {
+        "word": "6A",
+        "guess": "BUDGET",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The production cost of a film is commonly referred to as its budget."
+      },
+      {
+        "word": "1D",
+        "guess": "PITCH",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "In cricket, the surface prepared for a test match is called a pitch."
+      },
+      {
+        "word": "3D",
+        "guess": "BOWLING",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 80,
+        "reason": "In the context of the England vs South Africa cricket test, Dan Lawrence took wickets, which is a bowling performance."
+      }
+    ]
+  }
+}

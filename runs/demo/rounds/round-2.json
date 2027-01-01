@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "PROTEST##",
+    "I##O#P##E",
+    "T##S#I##L",
+    "C##SENATE",
+    "H####N##C",
+    "#BUDGET#T",
+    "#####R##I",
+    "########O",
+    "##SURGEON"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PROTEST",
+      "clue": "Action taken by Hindu groups against the film King in Madhya Pradesh.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hindu groups in MP protest Shah Rukh Khan's 'King' over scenes allegedly hurting sentiments",
+        "url": "https://www.newindianexpress.com/states/madhya-pradesh/2026/Dec/26/hindu-groups-in-mp-protest-shah-rukh-khans-king-over-scenes-allegedly-hurting-sentiments",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PITCH",
+      "clue": "Green-tinged surface prepared by curator Matt Page for the Boxing Day test.",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand wins toss and bowls against Australia in 3rd cricket test at MCG",
+        "url": "https://abcnews.com/Sports/wireStory/new-zealand-wins-toss-bowls-australia-3rd-cricket-139182453",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "TOSS",
+      "clue": "What did New Zealand win against Australia?",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand wins toss and bowls against Australia in 3rd cricket test at MCG",
+        "url": "https://abcnews.com/Sports/wireStory/new-zealand-wins-toss-bowls-australia-3rd-cricket-139182453",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SPINNER",
+      "clue": "Role performed by Dan Lawrence while taking three wickets for England.",
+      "topic": "sports",
+      "source": {
+        "title": "England shred South Africa top order on day one of second Test before battling Temba Bavuma fifty and Joe Root scare",
+        "url": "https://www.skysports.com/cricket/news/13627528/england-shred-south-africa-top-order-on-day-one-of-second-test-before-battling-temba-bavuma-fifty-and-joe-root-scare",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ELECTION",
+      "clue": "Event in which Serbian citizens vote for a new national leader.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What to expect as Serbia heads to key presidential election?",
+        "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "SENATE",
+      "clue": "Legislative chamber where Peggy Flanagan became the first Native American woman to serve.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity at all levels U.S. politics",
+        "url": "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "BUDGET",
+      "clue": "The production cost of the Shah Rukh Khan starrer is four hundred fifty crore.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Box Office Estimate Day 3: King collects Rs. 35 crores on Saturday; Shah Rukh Khan starrer hits Rs. 100 crore in 3 days",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/box-office-estimate-day-3-king-collects-rs-35-crores-on-saturday-shah-rukh-khan-starrer-hits-rs-100-crore-in-3-days/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SURGEON",
+      "clue": "Richard Kimble is a respected Chicago medical professional wrongly convicted of murder.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 Best Thrillers in the History of Cinema, Ranked",
+        "url": "https://collider.com/best-thriller-movies/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TOSS"
+        },
+        {
+          "word": "1D",
+          "guess": "PITCH"
+        },
+        {
+          "word": "1A",
+          "guess": "PROTEST"
+        },
+        {
+          "word": "3D",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "4D",
+          "guess": "ELECTION"
+        },
+        {
+          "word": "7A",
+          "guess": "FUGITIVE"
+        },
+        {
+          "word": "6A",
+          "guess": "BUDGET"
+        },
+        {
+          "word": "5A",
+          "guess": "SENATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PROTEST"
+        },
+        {
+          "word": "2D",
+          "guess": "TOSS"
+        },
+        {
+          "word": "7A",
+          "guess": "SURGEON"
+        },
+        {
+          "word": "6A",
+          "guess": "BUDGET"
+        },
+        {
+          "word": "4D",
+          "guess": "ELECTION"
+        },
+        {
+          "word": "1D",
+          "guess": "PITCH"
+        },
+        {
+          "word": "3D",
+          "guess": "BOWLER"
+        },
+        {
+          "word": "5A",
+          "guess": "SENATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ELECTION"
+        },
+        {
+          "word": "5A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "1A",
+          "guess": "PROTEST"
+        },
+        {
+          "word": "2D",
+          "guess": "TOSS"
+        },
+        {
+          "word": "7A",
+          "guess": "FUGITIVE"
+        },
+        {
+          "word": "6A",
+          "guess": "BUDGET"
+        },
+        {
+          "word": "1D",
+          "guess": "PITCH"
+        },
+        {
+          "word": "3D",
+          "guess": "BOWLING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

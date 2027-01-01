@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "topic_quota": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 2
+  },
+  "body_share": {
+    "sports": 0.5,
+    "entertainment": 0.5,
+    "current_affairs": 0.5
+  },
+  "familiarity_target": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 2
+  },
+  "clue_guidance": [
+    "For headline-based clues, ensure the primary noun or subject mentioned in the headline is referenced to anchor the player's search.",
+    "When writing body-based clues for technical terms, provide a clear, dictionary-style definition that avoids overly abstract phrasing."
+  ]
+}

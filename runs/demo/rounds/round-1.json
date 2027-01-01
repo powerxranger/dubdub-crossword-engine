@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-25",
+  "grid": [
+    "KING####S",
+    "###O#T##A",
+    "##JAVELIN",
+    "P##L#N##D",
+    "O##S#N##B",
+    "E####I##O",
+    "TRENDS##X",
+    "########E",
+    "##PORTALS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan starrer currently playing in theaters.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office: Shah Rukh Khan starrer stays steady on Day 2; likely to collect Rs. 45 crores on Christmas",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-shah-rukh-khan-starrer-stays-steady-on-day-2-likely-to-collect-rs-45-crores-on-christmas/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "GOALS",
+      "clue": "Scoring units tallied in a historic Division One match record.",
+      "topic": "sports",
+      "source": {
+        "title": "It was the day that 66 goals were scored in Division One",
+        "url": "https://www.bbc.com/sport/football/articles/cm4gny51z92yo",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SANDBOXES",
+      "clue": "Controlled environments used to test specific products before full regulatory implementation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What Should Be Local in AI? Global Technology, Domestic Needs",
+        "url": "https://orfme.org/research/what-should-be-local-in-ai-global-technology-domestic-needs/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "TENNIS",
+      "clue": "Sport played with a racket mentioned in the headline.",
+      "topic": "sports",
+      "source": {
+        "title": "Opinion | No one should have to come home for the holidays to ‘tennis racket mom’",
+        "url": "https://www.ms.now/opinion/tiktok-tennis-racket-mom-video-body-shaming",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "JAVELIN",
+      "clue": "Sporting discipline in which Neeraj Chopra is a defending champion.",
+      "topic": "sports",
+      "source": {
+        "title": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+        "url": "https://indianexpress.com/article/sports/tejaswin-shankar-indian-athletics-roadmap-coaching-2036-olympics-11020613/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "POET",
+      "clue": "A writer who creates verses and is celebrated for artistic expression",
+      "topic": "entertainment",
+      "source": {
+        "title": "Who Was the Carnatic Singer Who Won Sarojini Naidu’s Admiration?",
+        "url": "https://thebetterindia.com/culture/ms-subbulakshmi-sarojini-naidu-nightingale-of-india-12943119",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TRENDS",
+      "clue": "Early box office patterns for a new film release.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Early Box Office Trends: Shah Rukh Khan film seeing a drop on second day in India despite Christmas",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/king-early-box-office-trends-shah-rukh-khan-film-seeing-a-drop-on-second-day-in-india-despite-christmas-1407138",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PORTALS",
+      "clue": "Digital gateways launched by the Gujarat Chief Minister on Good Governance Day.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gujarat CM Launches e-Asset, G3 Prime & SPIPA Portals on Good Governance Day in Gandhinagar",
+        "url": "https://cmogujarat.gov.in/en/latest-news/gujarat-cm-launches-digital-initiatives-modules-good-governance-day",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "JAVELIN"
+        },
+        {
+          "word": "4D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOALS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRENDS"
+        },
+        {
+          "word": "8A",
+          "guess": "PORTALS"
+        },
+        {
+          "word": "6D",
+          "guess": "POET"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDBOXES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "4D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "7A",
+          "guess": "TRENDS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOALS"
+        },
+        {
+          "word": "6D",
+          "guess": "POET"
+        },
+        {
+          "word": "5A",
+          "guess": "JAVELIN"
+        },
+        {
+          "word": "8A",
+          "guess": "PORTALS"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDBOXES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KING"
+        },
+        {
+          "word": "3D",
+          "guess": "SANDBOXES"
+        },
+        {
+          "word": "8A",
+          "guess": "PORTALS"
+        },
+        {
+          "word": "2D",
+          "guess": "GOALS"
+        },
+        {
+          "word": "4D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "5A",
+          "guess": "JAVELIN"
+        },
+        {
+          "word": "7A",
+          "guess": "TRENDS"
+        },
+        {
+          "word": "6D",
+          "guess": "POET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

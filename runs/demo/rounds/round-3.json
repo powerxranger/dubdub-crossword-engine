@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-27",
+  "grid": [
+    "COPRA#C##",
+    "###A#BOWL",
+    "A##D##M##",
+    "U#SISTERS",
+    "C##O##D#T",
+    "TITLE#I#R",
+    "I##O##A#E",
+    "O##G##N#A",
+    "N##Y####K"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "COPRA",
+      "clue": "This product is used for oil extraction and is prepared by drying the kernel.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Press Information Bureau",
+        "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151275&NoteId=151275&ModuleId=16&reg=42&lang=1",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "RADIOLOGY",
+      "clue": "Medical imaging specialty for which Quantivly provides operational information.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Weekly Notable Startup Funding Report: 12/28/26",
+        "url": "https://alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-28-26/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "COMEDIAN",
+      "clue": "Person who wrote on X that those who censor films should be on the Board",
+      "topic": "entertainment",
+      "source": {
+        "title": "King actor says Shah Rukh Khan doesn’t hit women in axed Durga Puja scene: ‘Respect girls’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-actor-says-shah-rukh-khan-doesnt-hit-women-in-axed-durga-puja-scene-11022382/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "BOWL",
+      "clue": "Postseason football game won by the UCF team.",
+      "topic": "sports",
+      "source": {
+        "title": "UCF Football Scores Big Bowl Win over Minnesota",
+        "url": "https://www.ucf.edu/news/ucf-football-scores-big-bowl-win-over-minnesota/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "AUCTION",
+      "clue": "Competitive process where the Sultans secured Jake Fraser-McGurk for their squad.",
+      "topic": "sports",
+      "source": {
+        "title": "PSL salaries explained as Multan Sultans defend overseas player spending",
+        "url": "https://gulfnews.com/sport/cricket/psl-salaries-explained-as-multan-sultans-defend-overseas-player-spending-1.500797158",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "SISTERS",
+      "clue": "Singing siblings from Longding who use Instagram as their stage.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Meet Longding’s singing sisters—Instagram is their stage, Bollywood their teacher",
+        "url": "https://theprint.in/ground-reports/three-sisters-official-instagram-bollywood-arunachal-pradesh/3137470/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "STREAK",
+      "clue": "Consecutive record of high international earnings maintained by the actor since 2010.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Collections: Shah Rukh Khan starrer tops USD 10 million overseas and Rs. 250 Cr worldwide",
+        "url": "https://www.pinkvilla.com/entertainment/box-office/king-box-office-collections-shah-rukh-khan-starrer-tops-usd-10-million-overseas-and-rs-250-cr-worldwide-1407162",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TITLE",
+      "clue": "Trophy won by Spain in a serene manner during the World Cup.",
+      "topic": "sports",
+      "source": {
+        "title": "It had its highs – but 2026 has fractured football forever",
+        "url": "https://www.independent.co.uk/sport/football/football-2026-man-city-infantino-b3103935.html",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "CACTUS"
+        },
+        {
+          "word": "5D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "8A",
+          "guess": "TITLE"
+        },
+        {
+          "word": "6A",
+          "guess": "SISTERS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "RADIOLOGY"
+        },
+        {
+          "word": "1A",
+          "guess": "COPRA"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KAMRA"
+        },
+        {
+          "word": "6A",
+          "guess": "WANJENS"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "7D",
+          "guess": "STREAK"
+        },
+        {
+          "word": "5D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "8A",
+          "guess": "TITLE"
+        },
+        {
+          "word": "1A",
+          "guess": "COPRA"
+        },
+        {
+          "word": "2D",
+          "guess": "RADIOLOGY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COPRA"
+        },
+        {
+          "word": "2D",
+          "guess": "RADIOLOGY"
+        },
+        {
+          "word": "4A",
+          "guess": "BOWL"
+        },
+        {
+          "word": "5D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "6A",
+          "guess": "SISTERS"
+        },
+        {
+          "word": "8A",
+          "guess": "STILL"
+        },
+        {
+          "word": "7D",
+          "guess": "STREAK"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
