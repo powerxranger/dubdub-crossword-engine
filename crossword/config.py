@@ -73,7 +73,9 @@ def env(name: str, default: str = "") -> str:
 
 
 def creator_model() -> str:
-    return env("CREATOR_MODEL", "gemini-3-flash-preview")
+    # Flash-Lite is the only model on the free-tier key with a workable daily request
+    # budget (about 500 requests/day vs 20 for Flash preview).
+    return env("CREATOR_MODEL", "gemini-3.1-flash-lite")
 
 
 def player_model() -> str:
@@ -81,4 +83,4 @@ def player_model() -> str:
 
 
 def coach_model() -> str:
-    return env("COACH_MODEL", "gemini-3-flash-preview")
+    return env("COACH_MODEL", "gemini-3.1-flash-lite")

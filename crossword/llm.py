@@ -5,7 +5,9 @@ import hashlib
 import json
 import os
 import re
+import threading
 import time
+from collections import deque
 from pathlib import Path
 from typing import Any
 
@@ -16,6 +18,47 @@ from .config import LLM_CACHE_DIR
 
 class LLMError(RuntimeError):
     """Raised when the model cannot produce a usable response."""
+
+
+# Free-tier keys are rate limited per model (requests per minute). A process-wide
+# sliding window keeps us under the limit across the creator, coach and player clients.
+_RATE_LOCK = threading.Lock()
+_RATE_HISTORY: dict[str, deque[float]] = {}
+
+
+def _throttle(model: str, rpm_limit: int) -> None:
+    if rpm_limit <= 0:
+        return
+    while True:
+        with _RATE_LOCK:
+            q = _RATE_HISTORY.setdefault(model, deque())
+            now = time.monotonic()
+            while q and now - q[0] > 60.0:
+                q.popleft()
+            if len(q) < rpm_limit:
+                q.append(now)
+                return
+            wait = 60.0 - (now - q[0]) + 0.05
+        time.sleep(min(max(wait, 0.1), 5.0))
+
+
+def _default_rpm_limit(model: str) -> int:
+    name = model.lower()
+    if "flash-lite" in name:
+        return 14
+    if "flash-preview" in name or "flash-latest" in name:
+        return 4
+    if "gemma" in name:
+        return 25
+    return 10
+
+
+def _parse_duration_seconds(value: Any) -> float:
+    """Parse Google's retryDelay strings such as '34s' or '1.5s'."""
+    if isinstance(value, (int, float)):
+        return float(value)
+    m = re.match(r"^\s*([0-9]+(?:\.[0-9]+)?)s\s*$", str(value or ""))
+    return float(m.group(1)) if m else 0.0
 
 
 def parse_json_loose(text: str) -> Any:
@@ -63,8 +106,9 @@ class GeminiClient:
         temperature: float = 0.0,
         max_output_tokens: int = 4096,
         timeout: int = 120,
-        max_retries: int = 5,
+        max_retries: int = 6,
         thinking_budget: int = 0,
+        rpm_limit: int | None = None,
     ) -> None:
         self.model = model
         self.api_key = api_key or os.getenv("GEMINI_API_KEY", "").strip()
@@ -77,6 +121,7 @@ class GeminiClient:
         self.timeout = timeout
         self.max_retries = max_retries
         self.thinking_budget = thinking_budget
+        self.rpm_limit = _default_rpm_limit(model) if rpm_limit is None else int(rpm_limit)
         self.stats = {"api_calls": 0, "cache_hits": 0, "input_tokens": 0, "output_tokens": 0, "errors": 0}
 
     # ------------------------------------------------------------------ public
@@ -205,6 +250,8 @@ class GeminiClient:
         url = f"{self.API_ROOT}/{self.model}:generateContent"
         last_error = ""
         for attempt in range(self.max_retries + 1):
+            retry_delay = 0.0
+            _throttle(self.model, self.rpm_limit)
             try:
                 self.stats["api_calls"] += 1
                 resp = requests.post(
@@ -236,7 +283,7 @@ class GeminiClient:
                         if not text.strip():
                             raise LLMError(f"empty response (finishReason={finish})")
                         if finish == "MAX_TOKENS":
-                            # JSON will almost certainly be incomplete; still try, but flag it.
+                            # JSON will almost certainly be incomplete; treat as a failed call.
                             self.stats["errors"] += 1
                             raise LLMError("response hit MAX_TOKENS")
                         if use_cache:
@@ -244,21 +291,42 @@ class GeminiClient:
                         return text
                     except LLMError:
                         last_error = "malformed/truncated response"
-                        # truncated output will not improve on identical retry; keep small retry anyway
                     except Exception as exc:  # noqa: BLE001
                         last_error = f"response parse: {type(exc).__name__}: {exc}"
                 elif resp.status_code in (408, 409, 425, 429, 500, 502, 503, 504):
-                    last_error = f"HTTP {resp.status_code}: {resp.text[:200]}"
+                    body_text = resp.text or ""
+                    last_error = f"HTTP {resp.status_code}: {body_text[:500]}"
+                    # Parse Google's RetryInfo / QuotaFailure details when present.
+                    daily_quota = False
+                    try:
+                        err = (resp.json() or {}).get("error", {}) or {}
+                        for detail in err.get("details", []) or []:
+                            dtype = str(detail.get("@type", ""))
+                            if "RetryInfo" in dtype:
+                                retry_delay = max(retry_delay, _parse_duration_seconds(detail.get("retryDelay")))
+                            if "QuotaFailure" in dtype:
+                                for violation in detail.get("violations", []) or []:
+                                    qid = str(violation.get("quotaId", ""))
+                                    if "PerDay" in qid:
+                                        daily_quota = True
+                                    retry_delay = max(retry_delay, _parse_duration_seconds(violation.get("retryDelay")))
+                    except Exception:  # noqa: BLE001
+                        pass
+                    if daily_quota and resp.status_code == 429:
+                        self.stats["errors"] += 1
+                        raise LLMError(
+                            f"daily request quota exhausted for {self.model} on this API key: {body_text[:300]}"
+                        )
+                    ra = resp.headers.get("Retry-After")
+                    if ra and ra.isdigit():
+                        retry_delay = max(retry_delay, float(ra))
                 else:
                     # Non-retryable client error: fail fast with the body for debugging.
-                    raise LLMError(f"HTTP {resp.status_code}: {resp.text[:400]}")
+                    raise LLMError(f"HTTP {resp.status_code}: {resp.text[:500]}")
 
             if attempt < self.max_retries:
                 delay = min(2 ** attempt * 2.0, 30.0)
-                if resp is not None:
-                    ra = resp.headers.get("Retry-After")
-                    if ra and ra.isdigit():
-                        delay = min(float(ra), 45.0)
+                delay = max(delay, min(retry_delay, 90.0))
                 time.sleep(delay)
 
         self.stats["errors"] += 1
