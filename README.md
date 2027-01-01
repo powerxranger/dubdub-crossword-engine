@@ -152,13 +152,14 @@ python check_puzzle.py output/final-1.json output/final-2.json output/final-3.js
 python -m crossword baseline    # untrained playbook v0 on the same three final days
 python -m crossword compare     # final vs baseline table (also writes runs/final/baseline_comparison.json)
 python -m crossword show output/final-1.json
+python scripts/smoke.py         # offline artifact smoke test (starter checker + all deliverables)
 python -m pytest -q
 ```
 
 Notes:
 
 - **News is cached** in `data/news/YYYY-MM-DD.json`, so a fresh clone reproduces the same inputs without refetching. To fetch or refresh a day: `python -m crossword news --date YYYY-MM-DD [--force]`.
-- **LLM responses are cached** in `.cache/llm/` (gitignored). Re-running `demo` or `final` on this machine reuses them instead of spending quota. Delete `.cache/llm/` to force fresh model calls; outputs will then differ because LLM sampling is not bit-for-bit deterministic even at temperature 0.
+- **LLM responses are cached and committed** in `data/llm_cache/` (414 responses, about 540 KB). A fresh clone reproduces the recorded `demo`, `final` and `baseline` runs **byte-for-byte with zero API calls**, and `GEMINI_API_KEY` can be empty when every request is a cache hit. To force live model calls instead, point `CROSSWORD_CACHE_DIR` at a new empty directory (for example `.cache/live`) and put a key in `.env`; outputs will then differ because LLM sampling is not bit-for-bit deterministic even at temperature 0.
 - **Models:** all three roles use `gemini-3.1-flash-lite`. The key available for this assignment is on the Gemini free tier, where `gemini-3-flash-preview` allows only 20 requests per day — not enough for five training rounds, a final run and a baseline. Flash-Lite allows about 500 requests/day (15 RPM); the client throttles to 14 RPM across all clients in the process and honours `RetryInfo`/quota errors. Model names can be overridden in `.env`.
 - **Baseline diagnostic:** `python -m crossword baseline` runs the *untrained* playbook v0 on the same three final news days, read-only. It is not part of training and does not change the final creator; it exists only to test whether the learned playbook beats the generic starting point on unseen news.
 
@@ -179,6 +180,8 @@ crossword/
   runner.py        demo / final / baseline / compare orchestration
   cli.py           python -m crossword entry point
 data/news/         cached daily article corpus (public news URLs and text excerpts)
+data/llm_cache/    committed LLM responses for exact offline replay of demo/final/baseline
+scripts/smoke.py   offline smoke test over all reviewer-visible artifacts
 runs/              recorded training, final and baseline artifacts
 output/            final-1..3.json, improvement_log.md, one-page.pdf
 docs/              one-page.md (source of the PDF)
@@ -202,4 +205,12 @@ tests/             unit tests for layout, validation, player loop, feedback cont
 - **Small sample.** The evidence is five training rounds and three held-out days. One day's news can swing a persona by a word or two; the per-persona target band is 5–6, so a single word is the difference between "in target" and "off". That is why the baseline comparison on the same three days is reported alongside the training curve.
 - **The creator learns difficulty calibration, not new crossword-construction skill.** Layout and validation code do not change between rounds; what changes is what kind of clues/answers it selects.
 - **Article text is capped** (~9,000 characters cached, ~3,200 characters shown to the player per own-beat article; extraction sees ~2,600). Long features are truncated.
-- **LLM non-determinism.** Temperature is 0 and responses are cached, but a fresh uncached run can produce different clues and plays. The committed run is the recorded evidence; this repo includes the news cache but not the LLM cache.
+- **LLM non-determinism.** Temperature is 0 and the recorded responses are committed for exact replay, but a fresh uncached run can produce different clues and plays. The committed run is the recorded evidence.
+
+## What I would improve with another pass
+
+- **Answer-memory for the creator:** avoid reusing a word across puzzles (in the submitted run `KING` appears in `final-1` and `final-2` because one film dominated two news days).
+- **Damp the controller:** a single news day moves a persona by 1–2 words; average over more rounds, change fewer knobs per round, and require a deviation to persist before moving quotas.
+- **Clue-fairness pass:** add a reviewer rubric or human spot-check before shipping; it would catch vague clues such as `ASSET` and trivia-fragment answers such as `BABYWEAR`.
+- **Separate model families and broader context:** use a different model for the player than for the creator/coach, and show the player the whole day's headlines instead of only the eight source articles.
+- **More evidence:** run 10–15 training days and more held-out days; three held-out days give nine persona scores, too few to estimate improvement tightly.
