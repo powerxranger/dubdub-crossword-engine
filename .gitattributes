@@ -1,5 +1,6 @@
 # Generated data and run artifacts: collapse in GitHub diffs
 data/news/*.json linguist-generated=true
+data/llm_cache/*.json linguist-generated=true
 runs/demo/rounds/*.json linguist-generated=true
 runs/demo/meta/*.json linguist-generated=true
 runs/demo/playbooks/*.json linguist-generated=true

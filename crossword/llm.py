@@ -112,8 +112,8 @@ class GeminiClient:
     ) -> None:
         self.model = model
         self.api_key = api_key or os.getenv("GEMINI_API_KEY", "").strip()
-        if not self.api_key:
-            raise LLMError("GEMINI_API_KEY is not set (put it in .env)")
+        # The key is only required for live calls: a complete response cache can replay
+        # the recorded run without one.
         self.cache_dir = Path(cache_dir) if cache_dir else LLM_CACHE_DIR
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.temperature = temperature
@@ -234,6 +234,12 @@ class GeminiClient:
                 return data["text"]
             except Exception:
                 pass  # corrupt cache entry: fall through to a live call
+
+        if not self.api_key:
+            raise LLMError(
+                "GEMINI_API_KEY is not set (put it in .env) and this request is not in the committed cache; "
+                "add a key to make live calls, or use CROSSWORD_CACHE_DIR=data/llm_cache for the recorded run."
+            )
 
         payload: dict[str, Any] = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
