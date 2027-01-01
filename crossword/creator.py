@@ -30,7 +30,7 @@ Rewrite each clue once. Your job is to tighten wording and fix grammar, NOT to r
 Rules:
 - HEADLINE basis: a reader who has only seen the headline must be able to answer it. Use facts stated in the headline.
 - BODY basis: the clue must depend on a concrete fact from the article body that is NOT in the headline. It should still be fair to someone who read the article.
-- The answer must be the thing the clue describes. A clue for a word meaning "gore" must describe gore, not the director of the film.
+- The answer must be the thing the clue describes, and the clue must ask for it in a way that makes the answer the natural fill. A clue for a word meaning "gore" must describe gore, not the director of the film. If the answer is a common noun such as SINGER, do not write a clue that points to one famous vocalist's name.
 - Keep the draft's wording and key content words as far as possible; only edit what needs improving.
 - 5 to 16 words. Newspaper crossword style: present tense, specific, a little playful, never vague.
 - NEVER include the answer, its plural, or the answer hidden inside another word (e.g. ART inside START; ALBUM inside ALBUMS).
