@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "KOFTA####",
+    "###R###S#",
+    "##CINEMA#",
+    "###B###B#",
+    "###ACTION",
+    "#P#L#E#T#",
+    "#U###S#A#",
+    "#N###T#G#",
+    "REBELS#E#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KOFTA",
+      "clue": "Deep-fried dish consisting of a hard-boiled egg encased in spicy minced meat.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Side quest: A Bollywood film sent me to the kitchen",
+        "url": "https://scroll.in/article/1098121/side-quest-a-bollywood-film-sent-me-to-the-kitchen",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "TRIBAL",
+      "clue": "Youth group called upon by the President to strive for excellence.",
+      "topic": "sports",
+      "source": {
+        "title": "President Droupadi Murmu calls upon tribal youth to strive for excellence in sports & education",
+        "url": "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-25th-janjati-national-sports-competition-in-bhubaneswar-today/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "SABOTAGE",
+      "clue": "Malicious train-wrecking act now subject to investigation by the National Investigation Agency.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "2026 Winter Session of Parliament Adjourns Sine-Die: Key Legislative Bills",
+        "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/2026-winter-session-of-parliament-adjourns-sine-die-key-legislative-bills",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "CINEMA",
+      "clue": "Venue for watching movies listed in the 2027 release dates.",
+      "topic": "entertainment",
+      "source": {
+        "title": "2027 UK-Ireland cinema release dates: latest updates",
+        "url": "https://www.screendaily.com/news/2027-uk-ireland-cinema-release-dates-latest-updates/5223666.article",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "ACTION",
+      "clue": "Film genre featuring Rashmika Mandanna that was recently panned by critics.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mysaa movie review: Rashmika Mandanna’s action film is a snoozefest",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/mysaa-review-rashmika-mandanna-film-is-a-snoozefest-11029423/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "TESTS",
+      "clue": "The team must sweep Australia five-nil to qualify for the championship final in London.",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition",
+        "url": "https://www.hindustantimes.com/cricket/indian-mens-cricket-team-full-schedule-for-2027-check-matches-series-dates-and-opposition-101798768570925.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "PUNE",
+      "clue": "City that recently inaugurated a district sports centre to foster emerging athletic talent.",
+      "topic": "sports",
+      "source": {
+        "title": "Pune opens district sports centre to develop emerging athletes",
+        "url": "https://www.nyoooz.com/pune/opens-district-sports-centre-to-develop-emerging-athletes-2027-01-01",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "REBELS",
+      "clue": "Group that agreed to a humanitarian ceasefire in the Congo.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congolese government and rebels agree one-month humanitarian ceasefire",
+        "url": "https://www.belganewsagency.eu/press-releases/40151/congolese-government-and-rebels-agree-one-month-humanitarian-ceasefire/",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "7D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "1A",
+          "guess": "SCOTCH"
+        },
+        {
+          "word": "4A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "5A",
+          "guess": "ACTION"
+        },
+        {
+          "word": "8A",
+          "guess": "REBELS"
+        },
+        {
+          "word": "3D",
+          "guess": "SABOTAGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KOFTA"
+        },
+        {
+          "word": "5A",
+          "guess": "ACTION"
+        },
+        {
+          "word": "4A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "7D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "8A",
+          "guess": "REBELS"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3D",
+          "guess": "SABOTAGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SABOTAGE"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIBAL"
+        },
+        {
+          "word": "1A",
+          "guess": "SCOTCH"
+        },
+        {
+          "word": "7D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "8A",
+          "guess": "FRN"
+        },
+        {
+          "word": "4A",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "5A",
+          "guess": "ACTION"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "baseline-1",
+    "news_date": "2026-12-30",
+    "playbook_version": 0,
+    "candidate_count": 38,
+    "layout_nodes": 262,
+    "solutions_found": 6,
+    "layout_score": 69.0157,
+    "depths": {
+      "BATTER": "headline",
+      "AGENT": "body",
+      "SESSION": "headline",
+      "TRANSFER": "headline",
+      "CHARGES": "body",
+      "SONGS": "headline",
+      "STAGE": "headline",
+      "SAREES": "body"
+    },
+    "created_seconds": 15.9,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "BATTER",
+        "topic": "sports",
+        "clue": "Steve Smith is identified as this type of player for Australia.",
+        "depth": "headline"
+      },
+      {
+        "id": "2D",
+        "answer": "AGENT",
+        "topic": "current_affairs",
+        "clue": "AI software named Sheri that assists Texas drivers with chat conversations.",
+        "depth": "body"
+      },
+      {
+        "id": "3D",
+        "answer": "CHARGES",
+        "topic": "sports",
+        "clue": "The police submitted a file of evidence to determine if these should be brought.",
+        "depth": "body"
+      },
+      {
+        "id": "4A",
+        "answer": "SESSION",
+        "topic": "current_affairs",
+        "clue": "Parliamentary period that concludes once both houses are adjourned sine die.",
+        "depth": "headline"
+      },
+      {
+        "id": "5D",
+        "answer": "STAGE",
+        "topic": "entertainment",
+        "clue": "A platform where performers present their work to an audience.",
+        "depth": "headline"
+      },
+      {
+        "id": "6A",
+        "answer": "TRANSFER",
+        "topic": "sports",
+        "clue": "Period when Arsenal is encouraged to wait to sign Antonio Nusa.",
+        "depth": "headline"
+      },
+      {
+        "id": "7D",
+        "answer": "SONGS",
+        "topic": "entertainment",
+        "clue": "Musical compositions that are the focus of this year-end review.",
+        "depth": "headline"
+      },
+      {
+        "id": "8A",
+        "answer": "SAREES",
+        "topic": "entertainment",
+        "clue": "The clothing worn by women in a controversial scene involving Shah Rukh Khan.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "guess": "BATTER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly refers to Steve Smith as an Australia batter."
+      },
+      {
+        "word": "3D",
+        "guess": "CHARGES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the former cricketer explicitly mentions a file was passed to the CPS to decide on criminal charges."
+      },
+      {
+        "word": "6A",
+        "guess": "SUMMER",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly states Arsenal was encouraged to wait until the summer transfer window for Antonio Nusa."
+      },
+      {
+        "word": "4A",
+        "guess": "SESSION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the Winter Session of Parliament concluding."
+      },
+      {
+        "word": "7D",
+        "guess": "SONGS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline for story [7] explicitly mentions 5 outstanding Hindi film songs of 2026."
+      },
+      {
+        "word": "8A",
+        "guess": "SAREES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The film King stars Shah Rukh Khan and the clue refers to a controversial scene involving women's clothing, which is likely a saree."
+      },
+      {
+        "word": "5D",
+        "guess": "STAGE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for story [5] explicitly mentions bringing India's music scene to the stage."
+      },
+      {
+        "word": "2D",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 1,
+        "confidence": 0,
+        "reason": "I am a sports fan and have no knowledge of AI software or technology news outside of the provided headlines."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "1A",
+        "guess": "BATTER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly identifies Steve Smith as an Australia batter."
+      },
+      {
+        "word": "8A",
+        "guess": "SAREES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the film King explicitly mentions a scene depicting Bengali women dressed in sarees."
+      },
+      {
+        "word": "4A",
+        "guess": "WINTER",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The headline for story [4] explicitly mentions the Winter Session of Parliament concluding."
+      },
+      {
+        "word": "5D",
+        "guess": "STAGE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about Maybelline and Spotify explicitly mentions the platform Maybe It's My Stage where performers present their work."
+      },
+      {
+        "word": "6A",
+        "guess": "SUMMER",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The headline for story [6] explicitly mentions the summer transfer window as the time Arsenal is encouraged to wait for."
+      },
+      {
+        "word": "7D",
+        "guess": "SONGS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The article about the best Hindi film songs of 2026 explicitly discusses musical compositions as the focus of the year-end review."
+      },
+      {
+        "word": "3D",
+        "guess": "CHARGES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "In legal contexts, police submit evidence files to determine if criminal charges should be brought against an accused person."
+      },
+      {
+        "word": "2D",
+        "guess": "SHERI",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The clue explicitly names the AI software as Sheri."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "2D",
+        "guess": "AGENT",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly names the AI tool as Agent Sheri."
+      },
+      {
+        "word": "1A",
+        "guess": "BATTER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly identifies Steve Smith as an Australia batter."
+      },
+      {
+        "word": "4A",
+        "guess": "SESSION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that the Winter Session of Parliament concluded with the adjournment sine die."
+      },
+      {
+        "word": "6A",
+        "guess": "SUMMER",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the summer transfer window as the time Arsenal is encouraged to wait for."
+      },
+      {
+        "word": "3D",
+        "guess": "CHARGES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "In legal contexts, police submit evidence files to determine if formal charges should be brought against an accused individual."
+      },
+      {
+        "word": "5D",
+        "guess": "STAGE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for the Maybelline and Spotify story explicitly mentions bringing India's music scene to the stage."
+      },
+      {
+        "word": "7D",
+        "guess": "SONGS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for story 7 explicitly mentions 5 outstanding Hindi film songs."
+      },
+      {
+        "word": "8A",
+        "guess": "SAREES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The film King stars Shah Rukh Khan and the clue refers to a controversial scene involving traditional clothing, which fits the grid pattern."
+      }
+    ]
+  }
+}

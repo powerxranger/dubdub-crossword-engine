@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "ASSET####",
+    "F#####A##",
+    "CONCERT##",
+    "O#####H#P",
+    "N##T##L#O",
+    "#OVERSEAS",
+    "###S##T#T",
+    "KOFTA#E#E",
+    "###S##S#R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ASSET",
+      "clue": "The company monitors and controls equipment within manufacturing facilities.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "L&T Technology Services Bags $68.62 Million Five-Year Deal for Industrial Technology Solutions",
+        "url": "https://www.kotakneo.com/news/stocks/l-and-t-technology-services-bags-68-62-million-five-year-deal-for-industrial-technology-solutions/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AFCON",
+      "clue": "African football competition featured in the 2027 sporting events guide.",
+      "topic": "sports",
+      "source": {
+        "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+        "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "ATHLETES",
+      "clue": "Participants in the silver jubilee competition held at Kalinga Stadium.",
+      "topic": "sports",
+      "source": {
+        "title": "President Droupadi Murmu calls upon tribal youth to strive for excellence in sports & education",
+        "url": "https://newsonair.gov.in/president-droupadi-murmu-to-inaugurate-25th-janjati-national-sports-competition-in-bhubaneswar-today/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CONCERT",
+      "clue": "Musical event mentioned in the Chandigarh headline.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prem Dhillon Concert In Chandigarh: Firing Outside Club Hours Before Punjabi Singer’s Show",
+        "url": "https://www.brut.media/in/articles/firing-outside-chandigarh-club-hours-before-prem-dhillon-s-concert-bishnoi-gang-link-under-probe",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "POSTER",
+      "clue": "Digital graphic shared on social media to announce the new film project.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Audience-um Aavudaiyappanum’: R Parthiban announces single-shot, single-actor film",
+        "url": "https://www.thehindu.com/entertainment/movies/audience-um-aavudaiyappanum-r-parthiban-oththa-seruppu-size-7-iravin-nizhal/article71879607.ece",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "TESTS",
+      "clue": "Long-form matches that the Australian bowler considers the most rewarding.",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition",
+        "url": "https://www.hindustantimes.com/cricket/indian-mens-cricket-team-full-schedule-for-2027-check-matches-series-dates-and-opposition-101798768570925.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "OVERSEAS",
+      "clue": "International markets that contributed eight crore to the film's daily earnings.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection Day 8: Film collects Rs 10.11 crore on New Yearâs Eve, worldwide total crosses Rs 430 crore",
+        "url": "https://www.firstpost.com/lifestyle/king-box-office-collection-day-8-film-collects-rs-10-11-crore-on-new-years-eve-worldwide-total-crosses-rs-430-crore-14070324.html",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "KOFTA",
+      "clue": "Spicy minced mutton dish that resembles a daffodil when sliced.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Side quest: A Bollywood film sent me to the kitchen",
+        "url": "https://scroll.in/article/1098121/side-quest-a-bollywood-film-sent-me-to-the-kitchen",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AFCON"
+        },
+        {
+          "word": "2D",
+          "guess": "ATHLETES"
+        },
+        {
+          "word": "5D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "1A",
+          "guess": "SCADA"
+        },
+        {
+          "word": "3A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "4D",
+          "guess": "POSTER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "KEEMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "KOFTA"
+        },
+        {
+          "word": "3A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "4D",
+          "guess": "POSTER"
+        },
+        {
+          "word": "1D",
+          "guess": "AFCON"
+        },
+        {
+          "word": "6A",
+          "guess": "OVERSEAS"
+        },
+        {
+          "word": "1A",
+          "guess": "SCADA"
+        },
+        {
+          "word": "2D",
+          "guess": "ATHLETES"
+        },
+        {
+          "word": "5D",
+          "guess": "TESTS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SCADA"
+        },
+        {
+          "word": "1D",
+          "guess": "AFCON"
+        },
+        {
+          "word": "3A",
+          "guess": "CONCERT"
+        },
+        {
+          "word": "4D",
+          "guess": "POSTER"
+        },
+        {
+          "word": "2D",
+          "guess": "ATHLETES"
+        },
+        {
+          "word": "5D",
+          "guess": "TESTS"
+        },
+        {
+          "word": "6A",
+          "guess": "OVERSEAS"
+        },
+        {
+          "word": "7A",
+          "guess": "KEEMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

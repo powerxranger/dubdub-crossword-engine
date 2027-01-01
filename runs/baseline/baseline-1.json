@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "BATTER###",
+    "#G######C",
+    "SESSION#H",
+    "#N#T####A",
+    "#TRANSFER",
+    "###G#O##G",
+    "###E#N##E",
+    "#####G##S",
+    "SAREES###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BATTER",
+      "clue": "Steve Smith is identified as this type of player for Australia.",
+      "topic": "sports",
+      "source": {
+        "title": "Steve Smith: Australia batter casts doubt over MCG return after draw with New Zealand in third Test",
+        "url": "https://www.bbc.com/sport/cricket/articles/cmdxxq322637o",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "AGENT",
+      "clue": "AI software named Sheri that assists Texas drivers with chat conversations.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Making the Mission Possible: Modernizing Government without Starting Over",
+        "url": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/?bc=OTH",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CHARGES",
+      "clue": "The police submitted a file of evidence to determine if these should be brought.",
+      "topic": "sports",
+      "source": {
+        "title": "Former England cricketer accused of sexual assault and spiking drinks",
+        "url": "https://indianexpress.com/article/sports/cricket/former-england-cricketer-spiking-sexual-assault-file-passed-to-cps-11027219/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SESSION",
+      "clue": "Parliamentary period that concludes once both houses are adjourned sine die.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Both Houses of Parliament adjourned sine die, Winter Session concludes",
+        "url": "https://newsonair.gov.in/both-houses-of-parliament-adjourned-sine-die-winter-session-concludes/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "STAGE",
+      "clue": "A platform where performers present their work to an audience.",
+      "topic": "entertainment",
+      "source": {
+        "title": "When Music Meets Beauty: Maybelline New York And Spotify Bring India's Music Scene To The Stage",
+        "url": "https://elle.in/trending/when-music-meets-beauty-maybelline-new-york-and-spotify-bring-indias-music-scene-to-the-stage-12921902",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "TRANSFER",
+      "clue": "Period when Arsenal is encouraged to wait to sign Antonio Nusa.",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal encouraged by RB Leipzig to wait until summer transfer window for Antonio Nusa - Paper Talk",
+        "url": "https://www.skysports.com/football/transfer-paper-talk/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "SONGS",
+      "clue": "Musical compositions that are the focus of this year-end review.",
+      "topic": "entertainment",
+      "source": {
+        "title": "5 outstanding Hindi film songs of 2026—and a bonus Tamil track",
+        "url": "https://theprint.in/opinion/5-outstanding-hindi-film-songs-of-2026-and-a-bonus-tamil-track/3139562/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SAREES",
+      "clue": "The clothing worn by women in a controversial scene involving Shah Rukh Khan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 7: Shah Rukh Khan film crosses ₹200 crore but fails to show any growth midweek",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-film-crosses-200-crore-but-fails-to-show-any-growth-midweek-suhana-khan-siddharth-anand-101798649223642.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BATTER"
+        },
+        {
+          "word": "3D",
+          "guess": "CHARGES"
+        },
+        {
+          "word": "6A",
+          "guess": "SUMMER"
+        },
+        {
+          "word": "4A",
+          "guess": "SESSION"
+        },
+        {
+          "word": "7D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "8A",
+          "guess": "SAREES"
+        },
+        {
+          "word": "5D",
+          "guess": "STAGE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BATTER"
+        },
+        {
+          "word": "8A",
+          "guess": "SAREES"
+        },
+        {
+          "word": "4A",
+          "guess": "WINTER"
+        },
+        {
+          "word": "5D",
+          "guess": "STAGE"
+        },
+        {
+          "word": "6A",
+          "guess": "SUMMER"
+        },
+        {
+          "word": "7D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "3D",
+          "guess": "CHARGES"
+        },
+        {
+          "word": "2D",
+          "guess": "SHERI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AGENT"
+        },
+        {
+          "word": "1A",
+          "guess": "BATTER"
+        },
+        {
+          "word": "4A",
+          "guess": "SESSION"
+        },
+        {
+          "word": "6A",
+          "guess": "SUMMER"
+        },
+        {
+          "word": "3D",
+          "guess": "CHARGES"
+        },
+        {
+          "word": "5D",
+          "guess": "STAGE"
+        },
+        {
+          "word": "7D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "8A",
+          "guess": "SAREES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

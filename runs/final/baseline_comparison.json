@@ -1,0 +1,78 @@
+{
+  "dates": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "baseline_playbook_version": 0,
+  "final_playbook_version": 5,
+  "rows": [
+    {
+      "news_date": "2026-12-30",
+      "final": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      },
+      "baseline": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
+      },
+      "final_in_target": 2,
+      "baseline_in_target": 2
+    },
+    {
+      "news_date": "2026-12-31",
+      "final": {
+        "sports_fan": 8,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "baseline": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "final_in_target": 2,
+      "baseline_in_target": 0
+    },
+    {
+      "news_date": "2027-01-01",
+      "final": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6
+      },
+      "baseline": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "final_in_target": 2,
+      "baseline_in_target": 2
+    }
+  ],
+  "baseline_in_target": 4,
+  "final_in_target": 6,
+  "baseline_totals": {
+    "sports_fan": 19,
+    "entertainment_fan": 19,
+    "current_affairs_fan": 19
+  },
+  "final_totals": {
+    "sports_fan": 18,
+    "entertainment_fan": 17,
+    "current_affairs_fan": 16
+  },
+  "baseline_mean": {
+    "sports_fan": 6.33,
+    "entertainment_fan": 6.33,
+    "current_affairs_fan": 6.33
+  },
+  "final_mean": {
+    "sports_fan": 6.0,
+    "entertainment_fan": 5.67,
+    "current_affairs_fan": 5.33
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "CONTEST##",
+    "#C#####K#",
+    "#C##RADIO",
+    "PUB#E##N#",
+    "#P##V##G#",
+    "BATTER###",
+    "#N##N####",
+    "#C##U####",
+    "#Y#DEBUT#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CONTEST",
+      "clue": "Annual event where startups pitch for a hundred thousand dollar prize.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "OCCUPANCY",
+      "clue": "Percentage of seats filled during the evening film screenings on Wednesday.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Estimate Day 7: Shah Rukh Khan starrer likely to collect Rs. 11.50 to 11.75 crores on Wednesday",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-estimate-day-7-shah-rukh-khan-starrer-likely-to-collect-rs-11-50-to-11-75-crores-on-wednesday/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan starrer currently in its seventh day of release.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Estimate Day 7: Shah Rukh Khan starrer likely to collect Rs. 11.50 to 11.75 crores on Wednesday",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-estimate-day-7-shah-rukh-khan-starrer-likely-to-collect-rs-11-50-to-11-75-crores-on-wednesday/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "RADIO",
+      "clue": "Audio service providing game coverage via the CA Live app.",
+      "topic": "sports",
+      "source": {
+        "title": "Adelaide Strikers v Melbourne Stars: match preview",
+        "url": "https://www.cricket.com.au/news/4629211/big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "REVENUE",
+      "clue": "The total net income collected from theatrical releases in the year 2026.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Box Office Collection Day 14",
+        "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_14",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PUB",
+      "clue": "London venue co-owned by Brendon McCullum and other cricket figures.",
+      "topic": "sports",
+      "source": {
+        "title": "Former England cricketer accused of sexual assault and spiking drinks",
+        "url": "https://indianexpress.com/article/sports/cricket/former-england-cricketer-spiking-sexual-assault-file-passed-to-cps-11027219/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BATTER",
+      "clue": "Australian cricket player mentioned in the third Test headline.",
+      "topic": "sports",
+      "source": {
+        "title": "Steve Smith: Australia batter casts doubt over MCG return after draw with New Zealand in third Test",
+        "url": "https://www.bbc.com/sport/cricket/articles/cmdxxq322637o",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "DEBUT",
+      "clue": "Initial professional acting role for a newcomer in a cinema release.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 7: Shah Rukh Khan film crosses ₹200 crore but fails to show any growth midweek",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-film-crosses-200-crore-but-fails-to-show-any-growth-midweek-suhana-khan-siddharth-anand-101798649223642.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "DISRUPT"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "THE"
+        },
+        {
+          "word": "4A",
+          "guess": "RADIO"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "2D",
+          "guess": "OCCUPANCY"
+        },
+        {
+          "word": "4D",
+          "guess": "REVENUE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "TWENTYONE"
+        },
+        {
+          "word": "7A",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "4D",
+          "guess": "REVENUE"
+        },
+        {
+          "word": "1A",
+          "guess": "DISRUPT"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "4A",
+          "guess": "RADIO"
+        },
+        {
+          "word": "5A",
+          "guess": "SIX"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BATTLEFIELD"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "4A",
+          "guess": "RADIO"
+        },
+        {
+          "word": "2D",
+          "guess": "OCCUPANCY"
+        },
+        {
+          "word": "4D",
+          "guess": "REVENUE"
+        },
+        {
+          "word": "5A",
+          "guess": "SIX"
+        },
+        {
+          "word": "7A",
+          "guess": "DEBUT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

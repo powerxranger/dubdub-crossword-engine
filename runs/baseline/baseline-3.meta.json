@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "baseline-3",
+    "news_date": "2027-01-01",
+    "playbook_version": 0,
+    "candidate_count": 60,
+    "layout_nodes": 80001,
+    "solutions_found": 5,
+    "layout_score": 76.42,
+    "depths": {
+      "KOFTA": "body",
+      "TRIBAL": "headline",
+      "CINEMA": "headline",
+      "SABOTAGE": "body",
+      "ACTION": "headline",
+      "TESTS": "body",
+      "REBELS": "headline",
+      "PUNE": "headline"
+    },
+    "created_seconds": 65.2,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "KOFTA",
+        "topic": "entertainment",
+        "clue": "Deep-fried dish consisting of a hard-boiled egg encased in spicy minced meat.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "TRIBAL",
+        "topic": "sports",
+        "clue": "Youth group called upon by the President to strive for excellence.",
+        "depth": "headline"
+      },
+      {
+        "id": "3D",
+        "answer": "SABOTAGE",
+        "topic": "current_affairs",
+        "clue": "Malicious train-wrecking act now subject to investigation by the National Investigation Agency.",
+        "depth": "body"
+      },
+      {
+        "id": "4A",
+        "answer": "CINEMA",
+        "topic": "entertainment",
+        "clue": "Venue for watching movies listed in the 2027 release dates.",
+        "depth": "headline"
+      },
+      {
+        "id": "5A",
+        "answer": "ACTION",
+        "topic": "entertainment",
+        "clue": "Film genre featuring Rashmika Mandanna that was recently panned by critics.",
+        "depth": "headline"
+      },
+      {
+        "id": "6D",
+        "answer": "TESTS",
+        "topic": "sports",
+        "clue": "The team must sweep Australia five-nil to qualify for the championship final in London.",
+        "depth": "body"
+      },
+      {
+        "id": "7D",
+        "answer": "PUNE",
+        "topic": "sports",
+        "clue": "City that recently inaugurated a district sports centre to foster emerging athletic talent.",
+        "depth": "headline"
+      },
+      {
+        "id": "8A",
+        "answer": "REBELS",
+        "topic": "current_affairs",
+        "clue": "Group that agreed to a humanitarian ceasefire in the Congo.",
+        "depth": "headline"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "6D",
+        "guess": "INDIA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly states India must sweep Australia 5-0 to qualify for the WTC final."
+      },
+      {
+        "word": "2D",
+        "guess": "TRIBAL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "President Droupadi Murmu specifically called upon tribal youth to strive for excellence in sports and education."
+      },
+      {
+        "word": "7D",
+        "guess": "PUNE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that a district sports talent centre was inaugurated in Pune."
+      },
+      {
+        "word": "1A",
+        "guess": "SCOTCH",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "A Scotch egg is a classic deep-fried dish consisting of a hard-boiled egg encased in minced meat."
+      },
+      {
+        "word": "4A",
+        "guess": "CINEMA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline mentions 2027 UK-Ireland cinema release dates, and it fits the 6-letter requirement."
+      },
+      {
+        "word": "5A",
+        "guess": "ACTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline for the movie Mysaa describes it as an action film that was panned by critics."
+      },
+      {
+        "word": "8A",
+        "guess": "REBELS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for the Congo story explicitly mentions that rebels agreed to a humanitarian ceasefire."
+      },
+      {
+        "word": "3D",
+        "guess": "SABOTAGE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The clue describes a malicious act of train-wrecking, which is the definition of sabotage."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "1A",
+        "guess": "KOFTA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly describes nargisi kofta as a hard-boiled egg covered in spicy minced mutton."
+      },
+      {
+        "word": "5A",
+        "guess": "ACTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The review of the film Mysaa starring Rashmika Mandanna explicitly describes it as an action film."
+      },
+      {
+        "word": "4A",
+        "guess": "CINEMA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about 2027 release dates is explicitly titled as a cinema release schedule."
+      },
+      {
+        "word": "7D",
+        "guess": "PUNE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly states that Pune opened a district sports centre."
+      },
+      {
+        "word": "2D",
+        "guess": "TRIBAL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline for story [2] explicitly mentions the President calling upon tribal youth."
+      },
+      {
+        "word": "8A",
+        "guess": "REBELS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline for the Congo story explicitly mentions that the rebels agreed to a humanitarian ceasefire."
+      },
+      {
+        "word": "6D",
+        "guess": "INDIA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The headline mentions the Indian men's cricket team schedule for 2027, and India is the only logical five-letter team name fitting the context."
+      },
+      {
+        "word": "3D",
+        "guess": "SABOTAGE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 85,
+        "reason": "The clue describes a malicious act of train-wrecking, which is commonly referred to as sabotage."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3D",
+        "guess": "SABOTAGE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on the Railways (Amendment) Bill explicitly mentions NIA jurisdiction for malicious train-wrecking or sabotage."
+      },
+      {
+        "word": "2D",
+        "guess": "TRIBAL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions President Murmu calling upon tribal youth."
+      },
+      {
+        "word": "1A",
+        "guess": "SCOTCH",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "A Scotch egg is a classic dish consisting of a hard-boiled egg encased in minced meat."
+      },
+      {
+        "word": "7D",
+        "guess": "PUNE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The news package explicitly mentions that Pune opened a district sports centre to develop emerging athletes."
+      },
+      {
+        "word": "8A",
+        "guess": "FRN",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The article explicitly identifies the rebels in the Congo as the Front pour la Refondation de la Nation, abbreviated as FRN."
+      },
+      {
+        "word": "4A",
+        "guess": "CINEMA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline mentions 2027 UK-Ireland cinema release dates, and the grid structure fits."
+      },
+      {
+        "word": "5A",
+        "guess": "ACTION",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The headline for the Mysaa movie review explicitly describes it as an action film."
+      },
+      {
+        "word": "6D",
+        "guess": "INDIA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 95,
+        "reason": "The Indian men's cricket team is the subject of the 2027 schedule news, and they are frequently discussed in the context of qualifying for the World Test Championship final in London."
+      }
+    ]
+  }
+}

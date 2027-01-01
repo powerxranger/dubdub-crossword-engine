@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "baseline-2",
+    "news_date": "2026-12-31",
+    "playbook_version": 0,
+    "candidate_count": 42,
+    "layout_nodes": 36001,
+    "solutions_found": 1,
+    "layout_score": 70.4671,
+    "depths": {
+      "SPINNER": "body",
+      "RUNTIME": "body",
+      "ACTOR": "headline",
+      "LIFETIME": "headline",
+      "QUALIFY": "headline",
+      "TOUR": "headline",
+      "TARIFFS": "body",
+      "BEER": "headline"
+    },
+    "created_seconds": 46.8,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "SPINNER",
+        "topic": "sports",
+        "clue": "Type of bowler England is poised to play for the first time in the series.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "RUNTIME",
+        "topic": "entertainment",
+        "clue": "The duration of a movie from start to finish.",
+        "depth": "body"
+      },
+      {
+        "id": "3D",
+        "answer": "BEER",
+        "topic": "current_affairs",
+        "clue": "Popular Czech beverage mentioned in the headline.",
+        "depth": "headline"
+      },
+      {
+        "id": "4D",
+        "answer": "QUALIFY",
+        "topic": "sports",
+        "clue": "Action India successfully completed to secure a spot in the 2028 Olympic Games.",
+        "depth": "headline"
+      },
+      {
+        "id": "5A",
+        "answer": "ACTOR",
+        "topic": "entertainment",
+        "clue": "Professional who performs in a movie or game.",
+        "depth": "headline"
+      },
+      {
+        "id": "6A",
+        "answer": "LIFETIME",
+        "topic": "entertainment",
+        "clue": "Total earnings of a film over its entire theatrical run.",
+        "depth": "headline"
+      },
+      {
+        "id": "7D",
+        "answer": "TOUR",
+        "topic": "sports",
+        "clue": "Upcoming international cricket trip for which McDonald wants Smith and Lyon.",
+        "depth": "headline"
+      },
+      {
+        "id": "8A",
+        "answer": "TARIFFS",
+        "topic": "current_affairs",
+        "clue": "The 100 percent levy placed on Chinese-made electric vehicles in September 2024.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "guess": "SPINNER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states England is poised to play a frontline spinner for the first time in the series."
+      },
+      {
+        "word": "4D",
+        "guess": "QUALIFY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that India secured direct qualification for the 2028 Olympics."
+      },
+      {
+        "word": "3D",
+        "guess": "BEER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions a ban on Czech beer."
+      },
+      {
+        "word": "7D",
+        "guess": "INDIA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly mentions Australia's upcoming cricket tour of India."
+      },
+      {
+        "word": "6A",
+        "guess": "LIFETIME",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The article about the Shah Rukh Khan film mentions its lifetime earnings."
+      },
+      {
+        "word": "2D",
+        "guess": "RUNTIME",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The duration of a movie from start to finish is commonly referred to as its runtime."
+      },
+      {
+        "word": "5A",
+        "guess": "ACTOR",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline mentions an actor suing the makers of Grand Theft Auto VI."
+      },
+      {
+        "word": "8A",
+        "guess": "TARIFFS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline mentions a law targeting Chinese vehicle technology, and a 100 percent levy is a tariff."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "2D",
+        "guess": "RUNTIME",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about Shah Rukh Khan's film King explicitly mentions its 197-minute and 38-second runtime."
+      },
+      {
+        "word": "3D",
+        "guess": "BEER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions a ban on Czech beer."
+      },
+      {
+        "word": "5A",
+        "guess": "ACTOR",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the GTA 6 lawsuit explicitly refers to George Anthony Richardson as an actor."
+      },
+      {
+        "word": "6A",
+        "guess": "LIFETIME",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The article explicitly mentions the film's 'lifetime' earnings in the context of comparing it to Happy New Year."
+      },
+      {
+        "word": "7D",
+        "guess": "INDIA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The headline mentions McDonald wanting Smith and Lyon for the India tour."
+      },
+      {
+        "word": "4D",
+        "guess": "QUALIFY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline states India qualified for cricket in the 2028 Olympics, and the word fits the 7-letter requirement."
+      },
+      {
+        "word": "1A",
+        "guess": "SPINNER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The headline mentions England's bowling attack for the Cape Town Test, and 'spinner' is a common type of bowler in South African conditions."
+      },
+      {
+        "word": "8A",
+        "guess": "TARIFFS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline mentions Trump signing a law targeting Chinese vehicle technology, and a 100 percent levy is a tariff."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3D",
+        "guess": "BEER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states the Czech Republic drinks the most beer per capita and discusses its availability."
+      },
+      {
+        "word": "8A",
+        "guess": "TARIFFS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on the Connected Vehicle Security Act explicitly mentions that Biden levied 100 percent tariffs on Chinese-made electric vehicles."
+      },
+      {
+        "word": "7D",
+        "guess": "INDIA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 95,
+        "reason": "The headline explicitly mentions McDonald wanting Smith and Lyon for the India tour."
+      },
+      {
+        "word": "4D",
+        "guess": "QUALIFY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The headline explicitly states that India qualified for cricket in the 2028 Olympics."
+      },
+      {
+        "word": "6A",
+        "guess": "LIFETIME",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The headline for the Shah Rukh Khan film explicitly mentions 'beats Happy New Year lifetime' in reference to its box office earnings."
+      },
+      {
+        "word": "2D",
+        "guess": "RUNTIME",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 95,
+        "reason": "The duration of a movie from start to finish is commonly referred to as its runtime."
+      },
+      {
+        "word": "5A",
+        "guess": "ACTOR",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline mentions an actor suing the makers of Grand Theft Auto VI."
+      },
+      {
+        "word": "1A",
+        "guess": "SPINNER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The headline mentions Liam Patterson-White, who is a spin bowler, as a potential addition to the England squad for the Cape Town Test."
+      }
+    ]
+  }
+}
