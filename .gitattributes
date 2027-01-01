@@ -4,4 +4,5 @@ runs/demo/rounds/*.json linguist-generated=true
 runs/demo/meta/*.json linguist-generated=true
 runs/demo/playbooks/*.json linguist-generated=true
 runs/baseline/*.json linguist-generated=true
+runs/final/*.json linguist-generated=true
 output/final-*.json linguist-generated=true

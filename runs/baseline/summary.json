@@ -1,0 +1,80 @@
+{
+  "created_at": "2027-01-01T11:46:06.742933+00:00",
+  "dates": [
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "playbook_version": 0,
+  "rounds": [
+    {
+      "puzzle_id": "baseline-1",
+      "news_date": "2026-12-30",
+      "scores": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
+      },
+      "in_target": {
+        "sports_fan": true,
+        "entertainment_fan": true,
+        "current_affairs_fan": false
+      },
+      "in_target_count": 2
+    },
+    {
+      "puzzle_id": "baseline-2",
+      "news_date": "2026-12-31",
+      "scores": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "in_target": {
+        "sports_fan": false,
+        "entertainment_fan": false,
+        "current_affairs_fan": false
+      },
+      "in_target_count": 0
+    },
+    {
+      "puzzle_id": "baseline-3",
+      "news_date": "2027-01-01",
+      "scores": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 5
+      },
+      "in_target": {
+        "sports_fan": true,
+        "entertainment_fan": false,
+        "current_affairs_fan": true
+      },
+      "in_target_count": 2
+    }
+  ],
+  "all_personas_in_target": false,
+  "llm_stats": {
+    "creator": {
+      "api_calls": 15,
+      "cache_hits": 0,
+      "input_tokens": 85527,
+      "output_tokens": 24425,
+      "errors": 0
+    },
+    "coach": {
+      "api_calls": 0,
+      "cache_hits": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "errors": 0
+    },
+    "player": {
+      "api_calls": 72,
+      "cache_hits": 0,
+      "input_tokens": 177639,
+      "output_tokens": 3301,
+      "errors": 0
+    }
+  }
+}

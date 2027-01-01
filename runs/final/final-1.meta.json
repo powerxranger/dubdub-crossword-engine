@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "final-1",
+    "news_date": "2026-12-30",
+    "playbook_version": 5,
+    "candidate_count": 58,
+    "layout_nodes": 862,
+    "solutions_found": 6,
+    "layout_score": 51.8757,
+    "depths": {
+      "CONTEST": "body",
+      "OCCUPANCY": "body",
+      "BATTER": "headline",
+      "REVENUE": "body",
+      "RADIO": "body",
+      "KING": "headline",
+      "DEBUT": "body",
+      "PUB": "body"
+    },
+    "created_seconds": 28.1,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "CONTEST",
+        "topic": "current_affairs",
+        "clue": "Annual event where startups pitch for a hundred thousand dollar prize.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "OCCUPANCY",
+        "topic": "entertainment",
+        "clue": "Percentage of seats filled during the evening film screenings on Wednesday.",
+        "depth": "body"
+      },
+      {
+        "id": "3D",
+        "answer": "KING",
+        "topic": "entertainment",
+        "clue": "Shah Rukh Khan starrer currently in its seventh day of release.",
+        "depth": "headline"
+      },
+      {
+        "id": "4A",
+        "answer": "RADIO",
+        "topic": "sports",
+        "clue": "Audio service providing game coverage via the CA Live app.",
+        "depth": "body"
+      },
+      {
+        "id": "4D",
+        "answer": "REVENUE",
+        "topic": "entertainment",
+        "clue": "The total net income collected from theatrical releases in the year 2026.",
+        "depth": "body"
+      },
+      {
+        "id": "5A",
+        "answer": "PUB",
+        "topic": "sports",
+        "clue": "London venue co-owned by Brendon McCullum and other cricket figures.",
+        "depth": "body"
+      },
+      {
+        "id": "6A",
+        "answer": "BATTER",
+        "topic": "sports",
+        "clue": "Australian cricket player mentioned in the third Test headline.",
+        "depth": "headline"
+      },
+      {
+        "id": "7A",
+        "answer": "DEBUT",
+        "topic": "entertainment",
+        "clue": "Initial professional acting role for a newcomer in a cinema release.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1A",
+        "guess": "DISRUPT",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The headline mentions the Disrupt Startup Battlefield as the event where startups pitch."
+      },
+      {
+        "word": "3D",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the Shah Rukh Khan starrer 'King' is in its seventh day of release."
+      },
+      {
+        "word": "5A",
+        "guess": "THE",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The article mentions the pub is called The Boundary, and 'THE' fits the 3-letter requirement for the venue."
+      },
+      {
+        "word": "4A",
+        "guess": "RADIO",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The article for the Adelaide Strikers v Melbourne Stars match explicitly mentions listening to the game via ABC or SEN radio on the CA Live app."
+      },
+      {
+        "word": "6A",
+        "guess": "SMITH",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 95,
+        "reason": "Steve Smith is the Australian batter mentioned in the headline regarding the third Test against New Zealand."
+      },
+      {
+        "word": "7A",
+        "guess": "DEBUT",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue refers to an initial professional acting role, which is commonly called a debut in the film industry."
+      },
+      {
+        "word": "2D",
+        "guess": "OCCUPANCY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 40,
+        "reason": "The clue refers to the percentage of seats filled for the film screenings mentioned in the headlines."
+      },
+      {
+        "word": "4D",
+        "guess": "REVENUE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue refers to the total net income from theatrical releases, which is commonly referred to as box office revenue."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3D",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that the Shah Rukh Khan starrer currently in its seventh day of release is titled King."
+      },
+      {
+        "word": "2D",
+        "guess": "TWENTYONE",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The article states the evening shows for King peaked at 21.15% occupancy."
+      },
+      {
+        "word": "7A",
+        "guess": "DEBUT",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that King marks Suhana Khan's theatrical debut."
+      },
+      {
+        "word": "4D",
+        "guess": "REVENUE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The article on Avengers: Doomsday explicitly mentions the total Hindi net revenue for 2026 as 6,008.98 crore."
+      },
+      {
+        "word": "1A",
+        "guess": "DISRUPT",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 95,
+        "reason": "The headline explicitly mentions the Disrupt Startup Battlefield as the event where startups pitch."
+      },
+      {
+        "word": "6A",
+        "guess": "SMITH",
+        "correct": false,
+        "blank": false,
+        "streak_after": 2,
+        "confidence": 90,
+        "reason": "The headline explicitly mentions Steve Smith as the Australian batter in the third Test."
+      },
+      {
+        "word": "4A",
+        "guess": "RADIO",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The CA Live app is known for providing audio coverage of cricket matches."
+      },
+      {
+        "word": "5A",
+        "guess": "SIX",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 40,
+        "reason": "I am an entertainment fan and do not follow cricket venues, but I am guessing a common cricket-related term that fits the length."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "guess": "BATTLEFIELD",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly names the TechCrunch Startup Battlefield as the annual pitch contest with a $100,000 prize."
+      },
+      {
+        "word": "3D",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly identifies the Shah Rukh Khan starrer as King."
+      },
+      {
+        "word": "6A",
+        "guess": "SMITH",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "The headline explicitly mentions Steve Smith as the Australia batter in the third Test."
+      },
+      {
+        "word": "4A",
+        "guess": "RADIO",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The CA Live app is known for providing audio coverage of cricket matches."
+      },
+      {
+        "word": "2D",
+        "guess": "OCCUPANCY",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 40,
+        "reason": "The clue refers to the percentage of seats filled, which is commonly described as occupancy in the context of box office performance."
+      },
+      {
+        "word": "4D",
+        "guess": "REVENUE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The clue refers to the total net income from theatrical releases, which is commonly referred to as revenue in business and box office reporting."
+      },
+      {
+        "word": "5A",
+        "guess": "SIX",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 20,
+        "reason": "I am guessing based on the cricket context, though I have no specific knowledge of a venue co-owned by McCullum."
+      },
+      {
+        "word": "7A",
+        "guess": "DEBUT",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "A debut is the standard term for an actor's first professional role in a film."
+      }
+    ]
+  }
+}

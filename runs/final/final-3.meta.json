@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "final-3",
+    "news_date": "2027-01-01",
+    "playbook_version": 5,
+    "candidate_count": 36,
+    "layout_nodes": 12756,
+    "solutions_found": 6,
+    "layout_score": 51.3471,
+    "depths": {
+      "ASSET": "body",
+      "AFCON": "headline",
+      "CONCERT": "headline",
+      "ATHLETES": "body",
+      "OVERSEAS": "body",
+      "POSTER": "body",
+      "TESTS": "body",
+      "KOFTA": "body"
+    },
+    "created_seconds": 22.7,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "ASSET",
+        "topic": "current_affairs",
+        "clue": "The company monitors and controls equipment within manufacturing facilities.",
+        "depth": "body"
+      },
+      {
+        "id": "1D",
+        "answer": "AFCON",
+        "topic": "sports",
+        "clue": "African football competition featured in the 2027 sporting events guide.",
+        "depth": "headline"
+      },
+      {
+        "id": "2D",
+        "answer": "ATHLETES",
+        "topic": "sports",
+        "clue": "Participants in the silver jubilee competition held at Kalinga Stadium.",
+        "depth": "body"
+      },
+      {
+        "id": "3A",
+        "answer": "CONCERT",
+        "topic": "entertainment",
+        "clue": "Musical event mentioned in the Chandigarh headline.",
+        "depth": "headline"
+      },
+      {
+        "id": "4D",
+        "answer": "POSTER",
+        "topic": "entertainment",
+        "clue": "Digital graphic shared on social media to announce the new film project.",
+        "depth": "body"
+      },
+      {
+        "id": "5D",
+        "answer": "TESTS",
+        "topic": "sports",
+        "clue": "Long-form matches that the Australian bowler considers the most rewarding.",
+        "depth": "body"
+      },
+      {
+        "id": "6A",
+        "answer": "OVERSEAS",
+        "topic": "entertainment",
+        "clue": "International markets that contributed eight crore to the film's daily earnings.",
+        "depth": "body"
+      },
+      {
+        "id": "7A",
+        "answer": "KOFTA",
+        "topic": "entertainment",
+        "clue": "Spicy minced mutton dish that resembles a daffodil when sliced.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "1D",
+        "guess": "AFCON",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly mentions the Africa Cup of Nations, known as AFCON, as a major 2027 sporting event."
+      },
+      {
+        "word": "2D",
+        "guess": "ATHLETES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the Janjati National Sports Competition explicitly mentions over one thousand tribal athletes participating."
+      },
+      {
+        "word": "5D",
+        "guess": "TESTS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article on the Indian cricket team's 2027 schedule explicitly mentions that India will majorly feature in Tests and ODIs, and these are the long-form matches."
+      },
+      {
+        "word": "1A",
+        "guess": "SCADA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "SCADA is the standard industrial technology solution for monitoring and controlling manufacturing equipment."
+      },
+      {
+        "word": "3A",
+        "guess": "CONCERT",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for story [4] explicitly mentions a Prem Dhillon concert in Chandigarh."
+      },
+      {
+        "word": "4D",
+        "guess": "POSTER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "A digital graphic shared on social media to announce a film project is typically called a poster."
+      },
+      {
+        "word": "6A",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 1,
+        "confidence": 0,
+        "reason": "I do not have enough information from the headlines provided to identify specific international market earnings for the film King."
+      },
+      {
+        "word": "7A",
+        "guess": "KEEMA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 2,
+        "confidence": 90,
+        "reason": "Keema is a popular minced mutton dish and fits the 5-letter requirement for the crossword."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "7A",
+        "guess": "KOFTA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about Salaam Namaste explicitly identifies the dish as nargisi kofta, which resembles a daffodil."
+      },
+      {
+        "word": "3A",
+        "guess": "CONCERT",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions a Prem Dhillon concert in Chandigarh."
+      },
+      {
+        "word": "4D",
+        "guess": "POSTER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about R Parthiban's new film explicitly mentions he unveiled a motion poster to announce the project."
+      },
+      {
+        "word": "1D",
+        "guess": "AFCON",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline for the 2027 sporting events explicitly mentions AFCON as a major event."
+      },
+      {
+        "word": "6A",
+        "guess": "OVERSEAS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the film King explicitly mentions that it collected eight crore from overseas markets on Day 8."
+      },
+      {
+        "word": "1A",
+        "guess": "SCADA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "SCADA is the standard industrial control system used for monitoring and controlling equipment in manufacturing facilities."
+      },
+      {
+        "word": "2D",
+        "guess": "ATHLETES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The clue refers to the Kalinga Stadium, which is a major venue for sports, and athletes are the primary participants in such competitions."
+      },
+      {
+        "word": "5D",
+        "guess": "TESTS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Test cricket is the long-form format that bowlers traditionally consider the most rewarding and challenging."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "guess": "SCADA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 90,
+        "reason": "SCADA systems are the standard industrial OT used to monitor and control manufacturing processes as described in the LTTS article."
+      },
+      {
+        "word": "1D",
+        "guess": "AFCON",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions AFCON as one of the biggest sporting events of 2027."
+      },
+      {
+        "word": "3A",
+        "guess": "CONCERT",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions a Prem Dhillon concert in Chandigarh."
+      },
+      {
+        "word": "4D",
+        "guess": "POSTER",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "It is common for films to announce projects via a digital poster on social media."
+      },
+      {
+        "word": "2D",
+        "guess": "ATHLETES",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The clue refers to a competition at Kalinga Stadium, which is a major venue for athletics in India."
+      },
+      {
+        "word": "5D",
+        "guess": "TESTS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Test cricket is the traditional long-form format that bowlers consider the most rewarding."
+      },
+      {
+        "word": "6A",
+        "guess": "OVERSEAS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The term 'overseas' is commonly used in box office reporting to describe international market contributions for Indian films."
+      },
+      {
+        "word": "7A",
+        "guess": "KEEMA",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 80,
+        "reason": "Keema is a popular minced mutton dish and fits the 5-letter requirement for the crossword."
+      }
+    ]
+  }
+}

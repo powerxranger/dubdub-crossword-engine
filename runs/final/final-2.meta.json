@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-31",
+    "playbook_version": 5,
+    "candidate_count": 36,
+    "layout_nodes": 36001,
+    "solutions_found": 3,
+    "layout_score": 52.1129,
+    "depths": {
+      "COMPOST": "body",
+      "STRIKERS": "headline",
+      "BABYWEAR": "body",
+      "ROMANCE": "body",
+      "HEEL": "body",
+      "SCREEN": "body",
+      "DRAMA": "body",
+      "KING": "headline"
+    },
+    "created_seconds": 20.6,
+    "placed": [
+      {
+        "id": "1A",
+        "answer": "COMPOST",
+        "topic": "current_affairs",
+        "clue": "Organic fertilizer Rashdul learned to produce to improve his vegetable seedling quality.",
+        "depth": "body"
+      },
+      {
+        "id": "2D",
+        "answer": "STRIKERS",
+        "topic": "sports",
+        "clue": "Adelaide franchise that won the New Year's Eve match against the Stars.",
+        "depth": "headline"
+      },
+      {
+        "id": "3D",
+        "answer": "KING",
+        "topic": "entertainment",
+        "clue": "Shah Rukh Khan film that hit its lowest single-day haul on day eight.",
+        "depth": "headline"
+      },
+      {
+        "id": "4D",
+        "answer": "ROMANCE",
+        "topic": "entertainment",
+        "clue": "Gentle narrative theme in a Malayalam film that addresses an age gap.",
+        "depth": "body"
+      },
+      {
+        "id": "5A",
+        "answer": "SCREEN",
+        "topic": "entertainment",
+        "clue": "Surface where an actor might be seen hamming up a performance.",
+        "depth": "body"
+      },
+      {
+        "id": "6D",
+        "answer": "DRAMA",
+        "topic": "entertainment",
+        "clue": "A category of storytelling that includes the romantic fantasy film directed by Ram Kumar.",
+        "depth": "body"
+      },
+      {
+        "id": "7A",
+        "answer": "BABYWEAR",
+        "topic": "sports",
+        "clue": "Retail venture operated by the Leicestershire cricket volunteer and his wife.",
+        "depth": "body"
+      },
+      {
+        "id": "8A",
+        "answer": "HEEL",
+        "topic": "sports",
+        "clue": "Physical issue causing bother for Sonny Baker at the Centurion match.",
+        "depth": "body"
+      }
+    ]
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "2D",
+        "guess": "STRIKERS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states the Adelaide Strikers won the New Year's Eve match against the Stars."
+      },
+      {
+        "word": "3D",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly states the Shah Rukh Khan film is titled King."
+      },
+      {
+        "word": "8A",
+        "guess": "HEEL",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about the England cricket team explicitly mentions Sonny Baker had a heel issue at Centurion."
+      },
+      {
+        "word": "7A",
+        "guess": "BABYWEAR",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article about Bharat Patel explicitly mentions he runs a business called Cute & Cuddly Babywear."
+      },
+      {
+        "word": "1A",
+        "guess": "COMPOST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "Rashdul's green business involves sustainable farming practices, and compost is the standard organic fertilizer for vegetable seedlings."
+      },
+      {
+        "word": "5A",
+        "guess": "SCREEN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue refers to a surface where an actor performs, and 'screen' fits the 6-letter requirement."
+      },
+      {
+        "word": "6D",
+        "guess": "DRAMA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The clue refers to a category of storytelling, and drama is a common genre for films like those directed by Ram Kumar."
+      },
+      {
+        "word": "4D",
+        "guess": "ROMANCE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The clue describes a gentle narrative theme in a Malayalam film, and romance is a common genre for age-gap stories."
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3D",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The article explicitly states that Shah Rukh Khan's film King hit its lowest single-day haul on day eight."
+      },
+      {
+        "word": "2D",
+        "guess": "STRIKERS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly states that Stokes steered the Strikers to victory."
+      },
+      {
+        "word": "4D",
+        "guess": "ROMANCE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The article about the film BKU mentions it is a Malayalam rom-com that addresses an age gap between its protagonists."
+      },
+      {
+        "word": "6D",
+        "guess": "DRAMA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The article explicitly describes Irandu Vaanam as a drama romantic film."
+      },
+      {
+        "word": "5A",
+        "guess": "SCREEN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 90,
+        "reason": "The article on Tamil film performances mentions Suriya hamming up the screen in his action sequences."
+      },
+      {
+        "word": "8A",
+        "guess": "KNEE",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 60,
+        "reason": "Sports injuries like knee issues are common in cricket, and it fits the grid pattern."
+      },
+      {
+        "word": "1A",
+        "guess": "COMPOST",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "Rashdul's green business involves organic fertilizer, and compost is the most common form of such fertilizer."
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 1,
+        "confidence": 0,
+        "reason": "I am an entertainment fan and have no information about the Leicestershire cricket volunteer's retail venture."
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "1A",
+        "guess": "TRICHO",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 100,
+        "reason": "The article explicitly mentions Rashdul learned to make organic fertilizer named Tricho compost."
+      },
+      {
+        "word": "2D",
+        "guess": "STRIKERS",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly states that Stokes steered the Strikers to victory against the Stars."
+      },
+      {
+        "word": "3D",
+        "guess": "KING",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 100,
+        "reason": "The headline explicitly mentions the Shah Rukh Khan film 'King' and its box office performance."
+      },
+      {
+        "word": "8A",
+        "guess": "KNEE",
+        "correct": false,
+        "blank": false,
+        "streak_after": 1,
+        "confidence": 80,
+        "reason": "Sonny Baker is a cricketer and knee injuries are common physical issues that cause bother for players during matches."
+      },
+      {
+        "word": "5A",
+        "guess": "SCREEN",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 80,
+        "reason": "The grid shows S-R-E-N and screen is a common term for where an actor performs."
+      },
+      {
+        "word": "6D",
+        "guess": "DRAMA",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "Ram Kumar is a known director and drama is a common category for his storytelling style."
+      },
+      {
+        "word": "7A",
+        "guess": "",
+        "correct": false,
+        "blank": true,
+        "streak_after": 1,
+        "confidence": 0,
+        "reason": "I only have headline access to the Leicestershire cricket story and it does not mention the specific retail venture of the coach."
+      },
+      {
+        "word": "4D",
+        "guess": "ROMANCE",
+        "correct": true,
+        "blank": false,
+        "streak_after": 0,
+        "confidence": 60,
+        "reason": "The clue describes a common theme in Indian cinema, and 'Romance' fits the 7-letter requirement for the Malayalam film context."
+      }
+    ]
+  }
+}

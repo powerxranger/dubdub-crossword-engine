@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "SPINNER#B",
+    "######U#E",
+    "Q#####N#E",
+    "U###ACTOR",
+    "A#####I##",
+    "LIFETIME#",
+    "I###O#E##",
+    "F###U####",
+    "Y#TARIFFS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SPINNER",
+      "clue": "Type of bowler England is poised to play for the first time in the series.",
+      "topic": "sports",
+      "source": {
+        "title": "England in South Africa: Jofra Archer out? Liam Patterson-White in? How might tourists' bowling attack look for deciding Cape Town Test?",
+        "url": "https://www.skysports.com/cricket/news/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "RUNTIME",
+      "clue": "The duration of a movie from start to finish.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office Day 7: Shah Rukh Khan film earns Rs 410 cr; can’t match Jawan, Pathaan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-box-office-collection-day-7-shah-rukh-khan-film-earns-rs-410-crore-worldwide-11027772/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BEER",
+      "clue": "Popular Czech beverage mentioned in the headline.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ban on Czech beer? Czech Republic looks to restrict nighttime alcohol sales",
+        "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "QUALIFY",
+      "clue": "Action India successfully completed to secure a spot in the 2028 Olympic Games.",
+      "topic": "sports",
+      "source": {
+        "title": "India qualify for cricket in LA 2028 Olympics, Pakistan face tough road",
+        "url": "https://www.indiatoday.in/sports/cricket/story/cricket-olympics-2028-los-angeles-qualified-teams-cut-off-date-3072763-2026-12-31",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "ACTOR",
+      "clue": "Professional who performs in a movie or game.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor sues Grand Theft Auto VI makers over Boobie Ike resemblance",
+        "url": "https://www.bbc.com/news/articles/cj3vv9nvnk5go",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "LIFETIME",
+      "clue": "Total earnings of a film over its entire theatrical run.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King worldwide box office collection day 7: Shah Rukh Khan film finally crosses ₹400 crore, beats Happy New Year lifetime but lags 40% behind Jawan",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-worldwide-box-office-collection-day-7-shah-rukh-khan-suhana-khan-film-crosses-400-crore-siddharth-anand-beats-happy-new-year-jawan-pathaan-101798687377937.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "TOUR",
+      "clue": "Upcoming international cricket trip for which McDonald wants Smith and Lyon.",
+      "topic": "sports",
+      "source": {
+        "title": "McDonald wants Smith, Lyon for India tour",
+        "url": "https://www.cricket.com.au/news/4629578/andrew-mcdonald-wants-steve-smith-nathan-lyon-for-india-tour-australia-v-new-zealand-test-series-predicted-xi-stats-highlights-latest-news",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "TARIFFS",
+      "clue": "The 100 percent levy placed on Chinese-made electric vehicles in September 2024.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+        "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "4D",
+          "guess": "QUALIFY"
+        },
+        {
+          "word": "3D",
+          "guess": "BEER"
+        },
+        {
+          "word": "7D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "6A",
+          "guess": "LIFETIME"
+        },
+        {
+          "word": "2D",
+          "guess": "RUNTIME"
+        },
+        {
+          "word": "5A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "8A",
+          "guess": "TARIFFS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RUNTIME"
+        },
+        {
+          "word": "3D",
+          "guess": "BEER"
+        },
+        {
+          "word": "5A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "LIFETIME"
+        },
+        {
+          "word": "7D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4D",
+          "guess": "QUALIFY"
+        },
+        {
+          "word": "1A",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "8A",
+          "guess": "TARIFFS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BEER"
+        },
+        {
+          "word": "8A",
+          "guess": "TARIFFS"
+        },
+        {
+          "word": "7D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4D",
+          "guess": "QUALIFY"
+        },
+        {
+          "word": "6A",
+          "guess": "LIFETIME"
+        },
+        {
+          "word": "2D",
+          "guess": "RUNTIME"
+        },
+        {
+          "word": "5A",
+          "guess": "ACTOR"
+        },
+        {
+          "word": "1A",
+          "guess": "SPINNER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

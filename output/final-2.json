@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "COMPOST#K",
+    "#####T##I",
+    "#R#SCREEN",
+    "#O###I##G",
+    "#M###K#D#",
+    "BABYWEAR#",
+    "#N###R#A#",
+    "#C###S#M#",
+    "HEEL###A#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "COMPOST",
+      "clue": "Organic fertilizer Rashdul learned to produce to improve his vegetable seedling quality.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rashdul's green business rises above the floods",
+        "url": "https://www.ilo.org/resource/article/rashduls-green-business-rises-above-floods",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "STRIKERS",
+      "clue": "Adelaide franchise that won the New Year's Eve match against the Stars.",
+      "topic": "sports",
+      "source": {
+        "title": "Stokes steers Strikers to New Year's Eve Stars stampede",
+        "url": "https://www.cricket.com.au/news/4629621/match-report-adelaide-strikers-v-melbourne-stars-bbl16-stats-highlights-latest-news-short-stokes-rauf-maxwell-overton-siddle",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan film that hit its lowest single-day haul on day eight.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King box office collection day 8: Shah Rukh Khan film hits lowest single-day haul, earns ₹220 crore in a week",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-8-shah-rukh-khan-film-barely-sees-any-growth-as-it-completes-first-week-reaches-220-crore-101798732447810.html",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ROMANCE",
+      "clue": "Gentle narrative theme in a Malayalam film that addresses an age gap.",
+      "topic": "entertainment",
+      "source": {
+        "title": "2026: The 'quiet' Indian films that made a mark this year",
+        "url": "https://www.bbc.com/news/articles/c9vgg16xdmm1o",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "SCREEN",
+      "clue": "Surface where an actor might be seen hamming up a performance.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 Best Tamil Film Performances of 2026",
+        "url": "https://www.hollywoodreporterindia.com/features/insight/the-10-best-tamil-film-performances-of-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "DRAMA",
+      "clue": "A category of storytelling that includes the romantic fantasy film directed by Ram Kumar.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam Box Office Collection Day 7",
+        "url": "https://www.sacnilk.com/quicknews/Irandu_Vaanam_2026_Box_Office_Collection_Day_7",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BABYWEAR",
+      "clue": "Retail venture operated by the Leicestershire cricket volunteer and his wife.",
+      "topic": "sports",
+      "source": {
+        "title": "Leicestershire cricket coach honoured after 30 years of service",
+        "url": "https://www.bbc.com/news/articles/cjx2254y40yzo",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HEEL",
+      "clue": "Physical issue causing bother for Sonny Baker at the Centurion match.",
+      "topic": "sports",
+      "source": {
+        "title": "England in South Africa: Jofra Archer out? Liam Patterson-White in? How might tourists' bowling attack look for deciding Cape Town Test?",
+        "url": "https://www.skysports.com/cricket/news/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "STRIKERS"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "HEEL"
+        },
+        {
+          "word": "7A",
+          "guess": "BABYWEAR"
+        },
+        {
+          "word": "1A",
+          "guess": "COMPOST"
+        },
+        {
+          "word": "5A",
+          "guess": "SCREEN"
+        },
+        {
+          "word": "6D",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "4D",
+          "guess": "ROMANCE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "2D",
+          "guess": "STRIKERS"
+        },
+        {
+          "word": "4D",
+          "guess": "ROMANCE"
+        },
+        {
+          "word": "6D",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "5A",
+          "guess": "SCREEN"
+        },
+        {
+          "word": "8A",
+          "guess": "KNEE"
+        },
+        {
+          "word": "1A",
+          "guess": "COMPOST"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRICHO"
+        },
+        {
+          "word": "2D",
+          "guess": "STRIKERS"
+        },
+        {
+          "word": "3D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "KNEE"
+        },
+        {
+          "word": "5A",
+          "guess": "SCREEN"
+        },
+        {
+          "word": "6D",
+          "guess": "DRAMA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "ROMANCE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
