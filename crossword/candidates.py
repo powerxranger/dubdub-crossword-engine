@@ -52,6 +52,7 @@ Clues (both variants are required for every candidate):
 - Neither clue may contain the answer or any string containing it, even inside another word (e.g. ALBUM cannot appear in "albums"; ART cannot appear in "start"). Check spellings carefully.
 - No cryptic wordplay, no "...", no "this article", no direct dictionary definitions like "a word meaning".
 - Clues should sound like a real newspaper crossword: crisp, factual, a little playful but unambiguous.
+- The clue's wording must make the answer the natural fill. If the answer is a common noun (e.g. SINGER, DIRECTOR, FILM), do NOT clue it by describing one specific person or title, because the reader will answer with that proper name instead. Make the clue clearly ask for the common noun itself.
 - Do not mention the source's name in the clue.
 
 Ratings:
