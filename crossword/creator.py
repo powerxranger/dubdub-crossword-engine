@@ -66,12 +66,16 @@ def build_priorities(candidates: list[dict], playbook: dict) -> dict[str, float]
 
 
 def body_targets(playbook: dict) -> dict[str, int]:
-    """How many selected words in each beat must be body-only (answer absent from headline)."""
+    """How many selected words in each beat must be body-only (answer absent from headline).
+
+    Rounded half up (0.25/0.5/0.75 of 3 -> 1/2/2), so the 0.75 step does not jump straight
+    to an all-body grid for a three-word beat; 1.0 remains available as the hardest step.
+    """
     targets: dict[str, int] = {}
     for beat in BEATS:
         quota = int(playbook["topic_quota"].get(beat, 0))
         share = float(playbook["body_share"].get(beat, 0.0))
-        count = 0 if share <= 0 else min(quota, math.ceil(share * quota - 1e-9))
+        count = min(quota, max(0, math.floor(share * quota + 0.5)))
         targets[beat] = count
     return targets
 
@@ -269,16 +273,26 @@ def create_puzzle(
     # Normalise candidate classes so the solver sees them even if a test omitted the flag.
     for c in candidates:
         c.setdefault("in_headline", False)
-    attempts = [(seed, 14000, 10.0) for seed in (0, 1)] + [(seed, 30000, 14.0) for seed in (2, 3)]
+    # (seed, node_limit, time_limit, relaxed_classes). The first two attempts use the
+    # first extraction pool; if both fail we expand the pool once and search harder, with
+    # a relaxed final attempt that treats body-only counts as a minimum rather than exact.
+    attempts = [
+        (0, 36000, 20.0, False),
+        (1, 36000, 20.0, False),
+        (2, 80000, 30.0, False),
+        (3, 80000, 30.0, False),
+        (5, 120000, 45.0, True),
+    ]
     pool_for_search = candidates
     expanded = False
-    for seed, node_limit, time_limit in attempts:
+    for seed, node_limit, time_limit, relaxed in attempts:
         try:
             layout = solve_layout(
                 pool_for_search,
                 quota,
                 prio,
                 body_targets=targets,
+                relaxed_classes=relaxed,
                 seed=seed,
                 max_solutions=6,
                 node_limit=node_limit,
@@ -288,9 +302,14 @@ def create_puzzle(
         except LayoutError as exc:
             last_err = exc
             if verbose:
-                print(f"  creator: layout attempt seed={seed} failed ({exc})", flush=True)
+                print(f"  creator: layout attempt seed={seed} relaxed={relaxed} failed ({exc})", flush=True)
             if not expanded and seed >= 1:
-                pool_for_search = _expand_candidates(news_day, playbook, candidates, llm, verbose=verbose)
+                try:
+                    pool_for_search = _expand_candidates(news_day, playbook, candidates, llm, verbose=verbose)
+                except Exception as exp_exc:  # noqa: BLE001
+                    if verbose:
+                        print(f"  creator: candidate expansion failed ({type(exp_exc).__name__})", flush=True)
+                    pool_for_search = candidates
                 for c in pool_for_search:
                     c.setdefault("in_headline", False)
                 expanded = True

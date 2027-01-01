@@ -141,6 +141,24 @@ def test_connected_detects_islands():
     assert connected(g)
 
 
+def test_relaxed_classes_require_at_least_the_body_targets():
+    cands = make_pool()
+    prio = {c["answer"]: 1.0 for c in cands}
+    layout = solve_layout(
+        cands, QUOTA, prio, body_targets=BODY_TARGETS, relaxed_classes=True,
+        seed=0, max_solutions=4, node_limit=30000, time_limit=10,
+    )
+    body_counts = {}
+    head_counts = {}
+    for p in layout["placements"]:
+        bucket = head_counts if p["candidate"]["in_headline"] else body_counts
+        bucket[p["topic"]] = bucket.get(p["topic"], 0) + 1
+    for beat in QUOTA:
+        assert body_counts.get(beat, 0) >= BODY_TARGETS[beat]
+        assert head_counts.get(beat, 0) <= QUOTA[beat] - BODY_TARGETS[beat]
+    assert sum(body_counts.values()) + sum(head_counts.values()) == 8
+
+
 def test_numbering_uses_standard_crossword_rules():
     layout = build_valid_layout()
     clues = {p["answer"]: "A fair clue about something in the news" for p in layout["placements"]}
